@@ -126511,5 +126511,782 @@
     }
    ]
   }
+ },
+ "180426": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE 28-11-2026...pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "Annexure A 28-11-2026.pdf",
+    "pages": 30,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-08",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "2022. A formal compulsory briefing session will be held on 8 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberley. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CONTE"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:32.207Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
+ },
+ "180427": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE 28-11-2026.pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "ANNEXURE A - TECHNICAL  SPECIFICATIONS (JAN KEMPDORP CHC HIGH SECURITY FENCE ).pdf",
+    "pages": 5,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-10",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "s 2022. A formal compulsory briefing session will be held on 10 December 2026, 10h00am, Jankempdorp CHC, 1 Andalusia Street, Jankempdorp. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and should be deposited in the Bid Box"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CONTE"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:32.244Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
+ },
+ "180428": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE 28-11-2026.pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "ANNEXURE A (Technical Specifications for Digital Flouroscopy machine).pdf",
+    "pages": 13,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-07",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "s 2022. A formal compulsory briefing session will be held on 7 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberly. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and s"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:32.245Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
+ },
+ "180429": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE  28-11-2026.pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "ANNEXURE A - (Specifications for Ceiling Suspension machine for Main X-rays).pdf",
+    "pages": 10,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-07",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "2022. A formal compulsory briefing session will be held on 7 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberly. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and s"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CONTE"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:38.899Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
+ },
+ "180430": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE   28-11-2026.pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "ANNEXURE A - (Specifications for Ceiling Suspension machine for Ortho clinic).pdf",
+    "pages": 10,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-07",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "2022. A formal compulsory briefing session will be held on 7 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberly. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and s"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:40.968Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
+ },
+ "180431": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE 28-11-2026.pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "ANNEXURE A - (Specifications for Ceiling Suspension machine for Main X-rays).pdf",
+    "pages": 10,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-10",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "2022. A formal compulsory briefing session will be held on 10 December 2026, 10h00am, Dr Harry Surtie Hospital, Upington. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and should be deposited in the Bid Box situated at"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:42.625Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
+ },
+ "180432": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID NOTICE 29-11-2026...pdf",
+    "pages": 33,
+    "result": "text"
+   },
+   {
+    "title": "General Conditions of Contract.pdf",
+    "pages": 15,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2026-12-09",
+     "time": "10:00",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "s 2022. A formal compulsory briefing session will be held on 9 December 2026, 10h00am, Henrietta Stockdale Nursing College Classroom, Memorial Road, Kimberley. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and should be dep"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-11-29T12:36:44.853Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": " SBD 4 - Declaration of interest"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": " SBD 6.1 - Preference Points Claim Form"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": " Valid Tax Compliance Status PIN"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": " Certified CIPC/CIPRO Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": " Certified Copies of Identity Documents of company Directors"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
+    }
+   ]
+  }
  }
 }
