@@ -1,5 +1,21 @@
 [
  {
+  "at": "2026-12-12T18:56:44.246Z",
+  "ok": false,
+  "days": {
+   "2026-12-10": {
+    "error": "fetch failed (https://ocds-api.etenders.gov.za/api/OCDSReleases?PageNumber=1&PageSize=100&dateFrom=2026-12-10&dateTo=2026-12-10)"
+   },
+   "2026-12-11": {
+    "error": "fetch failed (https://ocds-api.etenders.gov.za/api/OCDSReleases?PageNumber=1&PageSize=100&dateFrom=2026-12-11&dateTo=2026-12-11)"
+   },
+   "2026-12-12": {
+    "error": "fetch failed (https://ocds-api.etenders.gov.za/api/OCDSReleases?PageNumber=1&PageSize=100&dateFrom=2026-12-12&dateTo=2026-12-12)"
+   }
+  },
+  "error": "eTenders API unreachable; kept previous data"
+ },
+ {
   "at": "2026-12-11T20:07:22.879Z",
   "ok": false,
   "days": {
@@ -3012,29 +3028,5 @@
   "unchanged": 263,
   "removed": 5,
   "total": 663
- },
- {
-  "at": "2026-11-04T07:46:02.820Z",
-  "ok": true,
-  "days": {
-   "2026-11-02": {
-    "releases": 115,
-    "badRecords": 0
-   },
-   "2026-11-03": {
-    "releases": 139,
-    "badRecords": 1
-   },
-   "2026-11-04": {
-    "releases": 10,
-    "badRecords": 0
-   }
-  },
-  "releases": 264,
-  "added": 4,
-  "updated": [],
-  "unchanged": 260,
-  "removed": 1,
-  "total": 666
  }
 ]
