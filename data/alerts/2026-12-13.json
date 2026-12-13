@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T18:30:35.914Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 0,
+  "closing_soon": 7
+ },
+ "new": {},
+ "closing_soon": {
+  "Supplies": {
+   "National": [
+    {
+     "id": "178267",
+     "title": "Cancellation of Supply and delivery of Capex Modular Building and facilities at various Power Stations",
+     "official_title": "Cancellation of Supply and delivery of Capex Modular Building and facilities at various Power Stations",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "National",
+     "trade": "Supplies",
+     "closing": "2026-12-16T10:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/178267.html"
+    }
+   ],
+   "Western Cape": [
+    {
+     "id": "180700",
+     "title": "Supply, delivery, maintenance and servicing of fire equipment for a contract period ending june 2027",
+     "official_title": "Supply, delivery, maintenance and servicing of fire equipment for a contract period ending june 2027",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Prince Albert Municipality",
+     "province": "Western Cape",
+     "trade": "Supplies",
+     "closing": "2026-12-16T12:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/180700.html"
+    },
+    {
+     "id": "181673",
+     "title": "New or Refurbished Mutli-Functional Wide Format Plotter Printers",
+     "official_title": "Purchase of New or Refurbished Mutli-Functional Wide Format Plotter Printers",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Overstrand Municipality",
+     "province": "Western Cape",
+     "trade": "Supplies",
+     "closing": "2026-12-16T12:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 12:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/181673.html"
+    },
+    {
+     "id": "181679",
+     "title": "Supply of Emergency Meals and Refreshments",
+     "official_title": "Supply and Delivery of Emergency Meals and Refreshments",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Overstrand Municipality",
+     "province": "Western Cape",
+     "trade": "Supplies",
+     "closing": "2026-12-16T12:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 12:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/181679.html"
+    }
+   ]
+  },
+  "Construction": {
+   "National": [
+    {
+     "id": "180502",
+     "title": "Replacement of burst geysers at silverpark, phumulani admin block, block e stationary store, block a 4th…",
+     "official_title": "Appointment of a contractor for replacement of burst geysers at silverpark, phumulani admin block, block e stationary store, block a 4th…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "South African Police Service",
+     "province": "National",
+     "trade": "Construction",
+     "closing": "2026-12-16T11:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/180502.html"
+    }
+   ]
+  },
+  "IT": {
+   "National": [
+    {
+     "id": "181761",
+     "title": "Invitation to appoint a suitably experiences and accredited service provider to supply i-node… (24 months)",
+     "official_title": "Invitation to appoint a suitably experiences and accredited service provider to supply i-node business virtual private network (vpn)…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Automotive Industry Development Centre (AIDC)",
+     "province": "National",
+     "trade": "IT",
+     "closing": "2026-12-16T11:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 11:00",
+     "briefing": "No briefing session",
+     "compulsory_briefing": false,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 4 form",
+       "SBD 6.1 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/181761.html"
+    }
+   ]
+  },
+  "Professional services": {
+   "Free State": [
+    {
+     "id": "181116",
+     "title": "Appoint an artist to design, create and install an outdoor sculpture “artwork” in the trail walk area…",
+     "official_title": "Request for quote to appoint an artist to design, create and install an outdoor sculpture “artwork” in the trail walk area of oliewenhuis…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "National Museum Bloemfontein",
+     "province": "Free State",
+     "trade": "Professional services",
+     "closing": "2026-12-16T12:00:00+02:00",
+     "closing_text": "Wed, 16 Dec 2026, 12:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 4 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/181116.html"
+    }
+   ]
+  }
+ }
+}
