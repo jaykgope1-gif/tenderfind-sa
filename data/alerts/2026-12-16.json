@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-15T23:55:22.745Z",
+ "generated_at": "2026-12-16T14:54:12.574Z",
  "site": "https://tenderfind.co.za",
  "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
  "counts": {
-  "new": 281,
+  "new": 282,
   "closing_soon": 0
  },
  "new": {
@@ -2948,6 +2948,33 @@
      "url": "https://tenderfind.co.za/tender/182305.html"
     },
     {
+     "id": "182564",
+     "title": "Conduct an External Quality Assessment Review (EQAR) of the SAWS Internal Audit Function",
+     "official_title": "Appointment of a Service Provider to Conduct an External Quality Assessment Review (EQAR) of the SAWS Internal Audit Function.",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "South African Weather Service",
+     "province": "National",
+     "trade": "Professional services",
+     "closing": "2027-01-18T11:00:00+02:00",
+     "closing_text": "Mon, 18 Jan 2027, 11:00",
+     "briefing": "Briefing · 01:11",
+     "compulsory_briefing": false,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 3.3 form",
+       "SBD 4 form",
+       "SBD 6.1 form",
+       "CSD registration report (your MAAA supplier number)",
+       "B-BBEE certificate or sworn affidavit",
+       "Pricing schedule or bill of quantities"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182564.html"
+    },
+    {
      "id": "182427",
      "title": "Heat pump training for the kruger national park",
      "official_title": "The appointment of a service provider to provide heat pump training for the kruger national park.",
@@ -5277,8 +5304,10 @@
      "compulsory_briefing": true,
      "cidb": "6EP",
      "checklist": {
-      "status": "none-found",
-      "items": []
+      "status": "found",
+      "items": [
+       "SBD 5 form"
+      ]
      },
      "url": "https://tenderfind.co.za/tender/182488.html"
     }
