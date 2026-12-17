@@ -1,0 +1,905 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T10:36:44.248Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 29,
+  "closing_soon": 1
+ },
+ "new": {
+  "Supplies": {
+   "Mpumalanga": [
+    {
+     "id": "182608",
+     "title": "Barberton waste water treatment PPE and chemicals: nelspruit regional office",
+     "official_title": "Barberton waste water treatment ppe and chemicals: nelspruit regional office",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Public Works",
+     "province": "Mpumalanga",
+     "trade": "Supplies",
+     "closing": "2026-12-21T11:00:00+02:00",
+     "closing_text": "Mon, 21 Dec 2026, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182608.html"
+    }
+   ],
+   "National": [
+    {
+     "id": "182349",
+     "title": "Service of the Hydro Health Water Purifier in the kitchens",
+     "official_title": "Service of the Hydro Health Water Purifier in the kitchens.",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Technology Innovation Agency",
+     "province": "National",
+     "trade": "Supplies",
+     "closing": "2026-12-22T11:00:00+02:00",
+     "closing_text": "Tue, 22 Dec 2026, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 4 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182349.html"
+    },
+    {
+     "id": "182430",
+     "title": "Supply and Install water coolers",
+     "official_title": "Supply and Install water coolers.",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Technology Innovation Agency",
+     "province": "National",
+     "trade": "Supplies",
+     "closing": "2026-12-22T11:00:00+02:00",
+     "closing_text": "Tue, 22 Dec 2026, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182430.html"
+    }
+   ],
+   "KwaZulu-Natal": [
+    {
+     "id": "182593",
+     "title": "Design, supply and printing of municipal branded calendars and diaries for 2027",
+     "official_title": "Design, supply and printing of municipal branded calendars and diaries for 2027.",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Nongoma Local Municipality",
+     "province": "KwaZulu-Natal",
+     "trade": "Supplies",
+     "closing": "2027-01-15T12:00:00+02:00",
+     "closing_text": "Fri, 15 Jan 2027, 12:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "Company registration documents (CIPC)",
+       "Bank confirmation letter"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182593.html"
+    }
+   ],
+   "Gauteng": [
+    {
+     "id": "182586",
+     "title": "Supply of Kitchen and Front of House Operating Equipment on an ‘‘As and When Needs Basis” (Re-advert)",
+     "official_title": "Supply And Delivery of Kitchen and Front of House Operating Equipment on an ‘‘As and When Needs Basis” (Re-advert)",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "JOBURG THEATRE (SOC) LTD",
+     "province": "Gauteng",
+     "trade": "Supplies",
+     "closing": "2027-01-22T12:00:00+02:00",
+     "closing_text": "Fri, 22 Jan 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182586.html"
+    },
+    {
+     "id": "182587",
+     "title": "Supply of Frozen, Dry Goods, Consumables & Cleaning Suppliers For Joburg City Theatre",
+     "official_title": "Supply Of Frozen, Dry Goods, Consumables & Cleaning Suppliers For Joburg City Theatre",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "JOBURG THEATRE (SOC) LTD",
+     "province": "Gauteng",
+     "trade": "Supplies",
+     "closing": "2027-01-22T12:00:00+02:00",
+     "closing_text": "Fri, 22 Jan 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182587.html"
+    }
+   ]
+  },
+  "IT": {
+   "National": [
+    {
+     "id": "182341",
+     "title": "Draftworx Licence Corporate IFRS Annual Licence -Annual Incudes 3 users (12 months)",
+     "official_title": "Draftworx Licence Corporate IFRS Annual Licence -Annual Incudes 3 users for 12months .",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Technology Innovation Agency",
+     "province": "National",
+     "trade": "IT",
+     "closing": "2026-12-22T11:00:00+02:00",
+     "closing_text": "Tue, 22 Dec 2026, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182341.html"
+    },
+    {
+     "id": "182618",
+     "title": "B-BBEE Software Management Tool for SANSA",
+     "official_title": "B-BBEE Software Management Tool for SANSA",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "South African National Space Agency",
+     "province": "National",
+     "trade": "IT",
+     "closing": "2027-01-18T16:00:00+02:00",
+     "closing_text": "Mon, 18 Jan 2027, 16:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 4 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182618.html"
+    },
+    {
+     "id": "182259",
+     "title": "Credit Report License for PPECB",
+     "official_title": "Provision of Credit Report License for PPECB",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Perishable Products Export Control Board",
+     "province": "National",
+     "trade": "IT",
+     "closing": "2027-02-03T11:00:00+02:00",
+     "closing_text": "Wed, 03 Feb 2027, 11:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 3.2 form",
+       "SBD 4 form",
+       "SBD 6.1 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182259.html"
+    }
+   ],
+   "Free State": [
+    {
+     "id": "182591",
+     "title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity… (36 months)",
+     "official_title": "CENTLEC (SOC) Ltd (hereafter referred to as CENTLEC) a Municipal Entity distributing electricity within Mangaung Metro invites a qualified…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "CENTLEC SOC LTD",
+     "province": "Free State",
+     "trade": "IT",
+     "closing": "2027-01-22T11:00:00+02:00",
+     "closing_text": "Fri, 22 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182591.html"
+    }
+   ],
+   "Gauteng": [
+    {
+     "id": "182583",
+     "title": "Facilitate Renewals and New Applications of Food and Beverages Licences on An as And When Needs Basis…",
+     "official_title": "Appointment Of a Service Provider to Facilitate Renewals and New Applications of Food and Beverages Licences on An as And When Needs Basis…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "JOBURG THEATRE (SOC) LTD",
+     "province": "Gauteng",
+     "trade": "IT",
+     "closing": "2027-01-22T12:00:00+02:00",
+     "closing_text": "Fri, 22 Jan 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182583.html"
+    }
+   ],
+   "Limpopo": [
+    {
+     "id": "182626",
+     "title": "Interactive Cloud-Based Customer Service Ticketing and Helpdesk Management System (3 years)",
+     "official_title": "Provision of an Interactive Cloud-Based Customer Service Ticketing and Helpdesk Management System for a period of three years",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Musina Local Municipality",
+     "province": "Limpopo",
+     "trade": "IT",
+     "closing": "2027-02-05T11:00:00+02:00",
+     "closing_text": "Fri, 05 Feb 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182626.html"
+    }
+   ]
+  },
+  "Construction": {
+   "National": [
+    {
+     "id": "182606",
+     "title": "Koppies magistrate office: repair and renovation ( civil engineering services)",
+     "official_title": "Koppies magistrate office: repair and renovation ( civil engineering services).",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Public Works",
+     "province": "National",
+     "trade": "Construction",
+     "closing": "2027-01-04T11:00:00+02:00",
+     "closing_text": "Mon, 04 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182606.html"
+    }
+   ],
+   "Gauteng": [
+    {
+     "id": "182585",
+     "title": "Secure Indoor Parking, Maintenance Support, And 24-Hour Roadside Assistance for the Joburg City Theatres…",
+     "official_title": "Appointment Of a Service Provider for The Provision of Secure Indoor Parking, Maintenance Support, And 24-Hour Roadside Assistance for the…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "JOBURG THEATRE (SOC) LTD",
+     "province": "Gauteng",
+     "trade": "Construction",
+     "closing": "2027-01-22T12:00:00+02:00",
+     "closing_text": "Fri, 22 Jan 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182585.html"
+    }
+   ],
+   "Mpumalanga": [
+    {
+     "id": "182595",
+     "title": "Construction of Tweefontein D (Emanaleni) 10Ml Reservoir",
+     "official_title": "Construction of Tweefontein D (Emanaleni) 10Ml Reservoir",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Thembisile Hani Local Municipality",
+     "province": "Mpumalanga",
+     "trade": "Construction",
+     "closing": "2027-02-04T12:00:00+02:00",
+     "closing_text": "Thu, 04 Feb 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": "5CE",
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182595.html"
+    }
+   ],
+   "Limpopo": [
+    {
+     "id": "182617",
+     "title": "Electrical Contractor for the relocation of 8km MV Feeder line in Musina Nancefield Extension 8",
+     "official_title": "Electrical Contractor for the relocation of 8km MV Feeder line in Musina Nancefield Extension 8",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Musina Local Municipality",
+     "province": "Limpopo",
+     "trade": "Construction",
+     "closing": "2027-02-05T11:00:00+02:00",
+     "closing_text": "Fri, 05 Feb 2027, 11:00",
+     "briefing": "Briefing · 02:32",
+     "compulsory_briefing": false,
+     "cidb": "4EP",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 3.2 form",
+       "MBD 3.3 form",
+       "MBD 4 form",
+       "MBD 5 form",
+       "MBD 7.1 form",
+       "MBD 7.2 form",
+       "MBD 7.3 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182617.html"
+    },
+    {
+     "id": "182620",
+     "title": "Electrical Contractor for the electrification of 90 households in Tshenzhelani Village",
+     "official_title": "Electrical Contractor for the electrification of 90 households in Tshenzhelani Village",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Musina Local Municipality",
+     "province": "Limpopo",
+     "trade": "Construction",
+     "closing": "2027-02-05T11:00:00+02:00",
+     "closing_text": "Fri, 05 Feb 2027, 11:00",
+     "briefing": "Briefing · 02:32",
+     "compulsory_briefing": false,
+     "cidb": "3EP",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 3.2 form",
+       "MBD 3.3 form",
+       "MBD 4 form",
+       "MBD 5 form",
+       "MBD 7.1 form",
+       "MBD 7.2 form",
+       "MBD 7.3 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182620.html"
+    },
+    {
+     "id": "182621",
+     "title": "Electrical Contractor for the electrification of 100 households in Sigonde Village",
+     "official_title": "Electrical Contractor for the electrification of 100 households in Sigonde Village",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Musina Local Municipality",
+     "province": "Limpopo",
+     "trade": "Construction",
+     "closing": "2027-02-05T11:00:00+02:00",
+     "closing_text": "Fri, 05 Feb 2027, 11:00",
+     "briefing": "Briefing · 02:32",
+     "compulsory_briefing": false,
+     "cidb": "3EP",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 3.2 form",
+       "MBD 3.3 form",
+       "MBD 4 form",
+       "MBD 5 form",
+       "MBD 7.1 form",
+       "MBD 7.2 form",
+       "MBD 7.3 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182621.html"
+    },
+    {
+     "id": "182624",
+     "title": "Rehabilitation of Lesley Manyathela stadium",
+     "official_title": "Contractor for the Rehabilitation of Lesley Manyathela stadium",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Musina Local Municipality",
+     "province": "Limpopo",
+     "trade": "Construction",
+     "closing": "2027-02-05T11:00:00+02:00",
+     "closing_text": "Fri, 05 Feb 2027, 11:00",
+     "briefing": "Briefing · 02:32",
+     "compulsory_briefing": false,
+     "cidb": "5GB",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3 form",
+       "MBD 3.1 form",
+       "MBD 3.2 form",
+       "MBD 3.3 form",
+       "MBD 4 form",
+       "MBD 5 form",
+       "MBD 7.1 form",
+       "MBD 7.2 form",
+       "MBD 7.3 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182624.html"
+    }
+   ]
+  },
+  "Other": {
+   "National": [
+    {
+     "id": "182600",
+     "title": "Defensive driving Course for NLC Officials",
+     "official_title": "Defensive driving Course for NLC Officials",
+     "nationwide": false,
+     "hq": "Gauteng",
+     "buyer": "National Lotteries Commission",
+     "province": "National",
+     "trade": "Other",
+     "closing": "2027-01-08T11:00:00+02:00",
+     "closing_text": "Fri, 08 Jan 2027, 11:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 4 form",
+       "SBD 6.1 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "COIDA letter of good standing",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182600.html"
+    }
+   ]
+  },
+  "Professional services": {
+   "National": [
+    {
+     "id": "182614",
+     "title": "B-BBEE Certification for SANSA",
+     "official_title": "B-BBEE Certification for SANSA",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "South African National Space Agency",
+     "province": "National",
+     "trade": "Professional services",
+     "closing": "2027-01-19T16:00:00+02:00",
+     "closing_text": "Tue, 19 Jan 2027, 16:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 4 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182614.html"
+    },
+    {
+     "id": "182602",
+     "title": "System support on the land administration web application and database integrity for… (3 years)",
+     "official_title": "Appointment of a service provider to provide system support on the land administration web application and database integrity for the…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Department of Land Reform and Rural Development",
+     "province": "National",
+     "trade": "Professional services",
+     "closing": "2027-01-27T11:00:00+02:00",
+     "closing_text": "Wed, 27 Jan 2027, 11:00",
+     "briefing": "No briefing session",
+     "compulsory_briefing": false,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 3.3 form",
+       "SBD 4 form",
+       "SBD 5 form",
+       "SBD 6.1 form"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182602.html"
+    },
+    {
+     "id": "182609",
+     "title": "Publication of award the Driver Monitoring System for Driver Safety Behaviour Programme and related hardware…",
+     "official_title": "Publication of award the Driver Monitoring System for Driver Safety Behaviour Programme and related hardware for about 2000 vehicles for…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "National",
+     "trade": "Professional services",
+     "closing": "2027-01-29T10:00:00+02:00",
+     "closing_text": "Fri, 29 Jan 2027, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182609.html"
+    }
+   ],
+   "Gauteng": [
+    {
+     "id": "182584",
+     "title": "JCT’s Strategic Sessions",
+     "official_title": "Appointment Of A Panel Service Providers For The Facilitation Of JCT’s Strategic Sessions",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "JOBURG THEATRE (SOC) LTD",
+     "province": "Gauteng",
+     "trade": "Professional services",
+     "closing": "2027-01-22T11:00:00+02:00",
+     "closing_text": "Fri, 22 Jan 2027, 11:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 2 form",
+       "MBD 3.1 form",
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "COIDA letter of good standing"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182584.html"
+    }
+   ],
+   "Mpumalanga": [
+    {
+     "id": "182596",
+     "title": "Compilation of the general valuation roll for the financial years 1 july 2028 to 2033 and supply…",
+     "official_title": "Appointment of a service provider for the compilation of the general valuation roll for the financial years 1 july 2028 to 2033 and supply…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Mbombela Local Municipality",
+     "province": "Mpumalanga",
+     "trade": "Professional services",
+     "closing": "2027-01-29T11:00:00+02:00",
+     "closing_text": "Fri, 29 Jan 2027, 11:00",
+     "briefing": "Non-compulsory briefing · Mon, 11 Jan · 10:00",
+     "compulsory_briefing": false,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182596.html"
+    },
+    {
+     "id": "182616",
+     "title": "Events Management Services for THLM (Re-Advert) (36 months)",
+     "official_title": "Appointment of a Panel of Service Providers for Provision of Events Management Services for THLM for a Period of 36 Months (Re-Advert)",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Thembisile Hani Local Municipality",
+     "province": "Mpumalanga",
+     "trade": "Professional services",
+     "closing": "2027-02-04T12:00:00+02:00",
+     "closing_text": "Thu, 04 Feb 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": "5CE",
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182616.html"
+    },
+    {
+     "id": "182625",
+     "title": "Of Town and Regional Planning Consultants to provide Town and Regional Planning Services… (36 months)",
+     "official_title": "Appointment of a Panel of Town and Regional Planning Consultants to provide Town and Regional Planning Services to Thembisile Hani Local…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Thembisile Hani Local Municipality",
+     "province": "Mpumalanga",
+     "trade": "Professional services",
+     "closing": "2027-02-04T12:00:00+02:00",
+     "closing_text": "Thu, 04 Feb 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": "5CE",
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182625.html"
+    }
+   ]
+  },
+  "Security": {
+   "Mpumalanga": [
+    {
+     "id": "182610",
+     "title": "Security Services to Thembisile Hani Local Municipality (Re-Advert) (36 months)",
+     "official_title": "Appointment of a Panel of Service Providers for Provision of Security Services to Thembisile Hani Local Municipality for a Period of 36…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Thembisile Hani Local Municipality",
+     "province": "Mpumalanga",
+     "trade": "Security",
+     "closing": "2027-02-04T12:00:00+02:00",
+     "closing_text": "Thu, 04 Feb 2027, 12:00",
+     "briefing": "Compulsory briefing",
+     "compulsory_briefing": true,
+     "cidb": "5CE",
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182610.html"
+    }
+   ]
+  },
+  "Maintenance & repairs": {
+   "Eastern Cape": [
+    {
+     "id": "182601",
+     "title": "Maintenance, repairs and servicing of airconditioning units at amathole and bcm districts, DPWI… (12 months)",
+     "official_title": "Maintenance, repairs and servicing of airconditioning units at amathole and bcm districts, dpwi offices for a period of 12 months",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Eastern Cape - Roads and Public Works",
+     "province": "Eastern Cape",
+     "trade": "Maintenance & repairs",
+     "closing": "2027-02-08T11:00:00+02:00",
+     "closing_text": "Mon, 08 Feb 2027, 11:00",
+     "briefing": "Compulsory briefing · 04:13",
+     "compulsory_briefing": true,
+     "cidb": "3ME",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 4 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "CIDB registration",
+       "COIDA letter of good standing",
+       "Pricing schedule or bill of quantities"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182601.html"
+    }
+   ]
+  }
+ },
+ "closing_soon": {
+  "Other": {
+   "KwaZulu-Natal": [
+    {
+     "id": "182383",
+     "title": "Mabheshwini mzondi phase 3 electrification of 22 new connections",
+     "official_title": "Scmu011/2026/2027 mabheshwini mzondi phase 3 electrification of 22 new connections",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Umkhanyakude District Municipality",
+     "province": "KwaZulu-Natal",
+     "trade": "Other",
+     "closing": "2026-12-20T12:00:00+02:00",
+     "closing_text": "Sun, 20 Dec 2026, 12:00",
+     "briefing": "Briefing · 09:00",
+     "compulsory_briefing": false,
+     "cidb": "3EP",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 4 form",
+       "MBD 6.1 form",
+       "MBD 7.2 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "CIDB registration",
+       "COIDA letter of good standing",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182383.html"
+    }
+   ]
+  }
+ }
+}
