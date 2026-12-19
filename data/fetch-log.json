@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-19T09:38:56.313Z",
+  "ok": true,
+  "days": {
+   "2026-12-17": {
+    "releases": 64,
+    "badRecords": 1
+   },
+   "2026-12-18": {
+    "releases": 11,
+    "badRecords": 0
+   },
+   "2026-12-19": {
+    "releases": 0,
+    "badRecords": 0
+   }
+  },
+  "releases": 75,
+  "added": 5,
+  "updated": [],
+  "unchanged": 70,
+  "removed": 1,
+  "total": 1251
+ },
+ {
   "at": "2026-12-18T10:03:31.677Z",
   "ok": true,
   "days": {
@@ -2995,29 +3019,5 @@
   "unchanged": 204,
   "removed": 0,
   "total": 944
- },
- {
-  "at": "2026-11-07T10:41:06.805Z",
-  "ok": true,
-  "days": {
-   "2026-11-05": {
-    "releases": 152,
-    "badRecords": 0
-   },
-   "2026-11-06": {
-    "releases": 202,
-    "badRecords": 0
-   },
-   "2026-11-07": {
-    "releases": 2,
-    "badRecords": 0
-   }
-  },
-  "releases": 356,
-  "added": 2,
-  "updated": [],
-  "unchanged": 354,
-  "removed": 2,
-  "total": 943
  }
 ]

@@ -6299,44 +6299,6 @@
    ]
   }
  },
- "178787": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "ADVERT - BID_12_2026-27 - INTERMEDIARY FOR SHORT-TERM INSURANCE FOR THREE (3) YEARS.pdf",
-    "pages": 1,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-19T12:12:21.052Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
  "178789": {
   "status": "ok",
   "docs": [
@@ -81277,6 +81239,254 @@
      "key": "professional",
      "label": "Professional registration (SACPCMP)",
      "snippet": "(SACPCMP, Pr. CPM or Pr. CM), 5 years’ post registration experience."
+    }
+   ]
+  }
+ },
+ "182730": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Notification of Award to Successful & Regret to Unsuccessful Tenderers - Galvanising of Steel.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-19T09:39:10.872Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182761": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Letter to extend validity period of Tender Final Rev.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-19T09:39:10.903Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182785": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Regret Letter for Unsuccessful Suppliers - Fire System Maintenance.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-19T09:39:13.249Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182788": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Letter to Extend validity period of Tender Signed-00.pdf",
+    "pages": 2,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-19T09:39:10.904Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182792": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "BID DOCUMENT-THE APPOINTMENT OF A SERVICE PROVIDER FOR THE PROVISION OF PRINTING SUPPLY AND DELIVERY OF A4 CASE FILES WITH LABELS AND CLIPS TO VARIOUS CCMA RE-ADVE.pdf",
+    "pages": 76,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": "2027-01-18",
+     "time": null,
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "OD OF 36 MONTHS. A Compulsory Briefing Session will be held as follows: Date: 18 January 2027 at 11:0 0AM Through Microsoft Teams (Virtual) Bid Closing Date, time and venue: 01 February 2027 at 11:00 AM at CCMA National Office, 28 Harrison Street, JCI Building, 12th Floor, Johannesburg (Deposit in the tender b"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "ust be registered on the Central Supplier Database (CSD) prior to submitting bids and include in their bid a copy of their Master Registration Number (Supplier Number) in order for CCMA to verify the bidder’s tax status on CSD and other Governi"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-19T09:39:13.352Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": "ANNEXURE 2: SBD 1 30 ANNEXURE 3: SBD 3.3 (TO BE ENCLOSED IN ENVELOPE ) 33 ANNEXURE 4: SBD 4"
+    },
+    {
+     "key": "sbd-3.3",
+     "label": "SBD 3.3 form",
+     "snippet": "ANNEXURE 3: SBD 3.3 (TO BE ENCLOSED IN ENVELOPE ) 33"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": "ANNEXURE 4: SBD 4 35 ANNEXURE 5: SBD 6.1 38 ANNEXURE 6: SBD 7.2 47 ANNEXURE 7: CCMA'S STANDARD CONDITIONS OF BID 51 ANNEXURE 8: POPIA CON"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": "ANNEXURE 5: SBD 6.1 38 ANNEXURE 6: SBD 7.2 47 ANNEXURE 7: CCMA'S STANDARD CONDITIONS OF BID 51 ANNEXURE 8: POPIA CONSENT FORM 77 P"
+    },
+    {
+     "key": "sbd-7.2",
+     "label": "SBD 7.2 form",
+     "snippet": "ANNEXURE 6: SBD 7.2 47 ANNEXURE 7: CCMA'S STANDARD CONDITIONS OF BID 51 ANNEXURE 8: POPIA CONSENT FORM 77 Page 3"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "11.2.6 Latest Central Supplier Database Report"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "11.3.1 Valid tax clearance certificate(s), A tax compliance status PIN must be included in the bid response to"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "11.3.11 BBBEE Certificate Note: If a bidder is a Consortium, Joint Venture or Prime Contractor with Subcontractor(s), the document"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "11.2.3 Copy of Company Registration Documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": "11.2.4 Copy of Identity Documents of the owner(s)"
     }
    ]
   }
