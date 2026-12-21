@@ -1478,72 +1478,6 @@
    ]
   }
  },
- "177285": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "TENDER DOCUMENT FOR PRINTERS.pdf",
-    "pages": 47,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": null,
-     "time": null,
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "of Specific Goals. Compulsory Briefing Session Date: Time: Venue: N/A Preferential Procurement Regulations, 2022 – Local Content Requirement ANY ENQUIRIES REGARDING BIDDING PROCEDURES MAY BE DIRECTED TO Section: Supply Chain Management Section: Corporate Support Services: Auxiliary Services Contact Pers"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "als to prospective suppliers who are not registered on the CSD (Central Supplier Database). 11 Site / Information Meetings None 12 Stamp and Other Duties The successful bidder will be liable for all duties and costs on legal documents resulting in"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-07T02:49:30.369Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "1 Proof of Central Suppliers Database (CSD) registration"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "3 Certified ID copies of company directors"
-    },
-    {
-     "key": "rates",
-     "label": "Municipal rates account, not in arrears",
-     "snippet": "4 Recent Statement of Municipal rates and taxes or municipal service charges for both"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": "6 Bank rating letter 7 Copy of 3 years audited financial statements (AFS) The JB Marks LM reserves the right to increase or decrease the"
-    }
-   ]
-  }
- },
  "177328": {
   "status": "ok",
   "docs": [
@@ -4951,72 +4885,6 @@
    ]
   }
  },
- "178612": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFP-PROVISION-OF-EAP-WELLNESS-SERVICES-FOR-JDA-FOR-36-MONTHS.pdf",
-    "pages": 44,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": false,
-     "date": "2026-11-26",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "18 NOVEMBER 2026 NON-COMPULSORY BRIEFING DATE: 26 NOVEMBER 2026 TIME :10H00 – 11H00 VENUE: Ms. Teams virtual platform link (Click the link below to join the meeting) https://teams.microsoft.com/meet/3381606709868262?p=Zvm38fKk02xVRZXDW"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "tender will be awarded to a bidder who is not registered on CSD. 6.1.13 The tender will be evaluated in terms of the PPR of 2022. A bidder who fails to complete the Offer page and pricing table in full will be disqualified Notes • Any fee proposals must"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-18T12:18:13.020Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "(Rounded off to 88) points for them to proceed to the next phase of evaluation (price and BBBEE)."
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "identity documents N/A 3 years of audited financial statements N/A Company profile and background in Business continuity m"
-    },
-    {
-     "key": "rates",
-     "label": "Municipal rates account, not in arrears",
-     "snippet": "Current municipal account N/A Valid BBBEE status level certificate N/A Company registration documents N/A CTS letter from SARS N/A Valid"
-    }
-   ]
-  }
- },
  "178636": {
   "status": "ok",
   "docs": [
@@ -5444,38 +5312,6 @@
      "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFIDAVIT [TICK APPLICABLE BOX]"
     }
    ]
-  }
- },
- "178680": {
-  "status": "no-pdf",
-  "docs": [],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-18T12:18:13.207Z",
-  "checklist": {
-   "status": "unreadable",
-   "section": false,
-   "items": []
   }
  },
  "178682": {
@@ -6424,49 +6260,6 @@
   "extracted_at": "2026-11-19T12:12:22.930Z",
   "checklist": {
    "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
- "178796": {
-  "status": "scanned",
-  "docs": [
-   {
-    "title": "PANEL OF SERVICE PROVIDERS FOR VEHICLE, EQUIPMENT, PLANT MAINTENANCE AND BREAKDOWNS.pdf",
-    "pages": 57,
-    "result": "scanned"
-   },
-   {
-    "title": "ANNEXURE - LIST OF EXISTING MUNICIPAL FLEET.pdf",
-    "pages": 2,
-    "result": "scanned"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-20T02:50:38.261Z",
-  "checklist": {
-   "status": "unreadable",
    "section": false,
    "items": []
   }
@@ -9455,93 +9248,6 @@
    "items": []
   }
  },
- "179184": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "TENDER DOCUMENT- UPGRADING OF CBD ROADS AND STORMWATER-FINAL-.pdf",
-    "pages": 137,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": null,
-     "time": "02:10",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "s and venue for the compulsory Clarification Meeting are: Not applicable F.2.8 Change ‘five working days’ to ‘seven working days. Working days shall be from Monday to Friday and shall exclude all gazetted public holidays. F.2.10 All tenderers must be registered for Value Added Tax (VAT) with the South Afric"
-   },
-   "cidb_grade": {
-    "value": "8CE",
-    "source": "regex",
-    "snippet": "F 3.1KM CBD ROADS & STORMWATER CIDB CONTRACTOR GRADING: 8CE OR HIGHER TENDER DOCUMENT 12 MONTHS DURATION ..... This Bid closes at 12h00 on 21 December 2 0 2 6. Tender documents to be emailed back to tenders.scm@winniemmlm.gov.za. The su"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "opy(ies) of Director(s) (not older than 3 months), proof of CSD Registration • SARS Valid PIN Printout • Bid documents MBD1, MBD4, MBD6.1, MBD 8 and MDB 9 • Billing Clearance Certificate or Statement of Municipal Accounts confirming that no undisputed muni"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-21T02:49:29.063Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "mbd-1",
-     "label": "MBD 1 form",
-     "snippet": "INVITATION TO BID MBD 1 YOU ARE HEREBY INVITED TO BID FOR REQUIREMENTS OF THE (NAME OF MUNICIPALITY/ MUNICIPAL ENTITY) BID NUMBER: WMM -LM 000"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "OR CSD No: PEOPLE LIVING WITH DISABILITY [TICK APPLICABLE BOX] Yes No MILITARY VETERAN Yes No [DOCUMENTARY PROOF/ SWORN"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "TAX COMPLIANCE STATUS TCS PIN:"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "[DOCUMENTARY PROOF/ SWORN AFFIDAVIT (FOR PEOPLE LIVING WITH DISABILITIES) MUST BE SUBMITTED IN"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": "L CONTRACTOR'S CERTIFICATE OF REGISTRATION WITH CIDB ................................. T35"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "E REGISTRATION CERTIFICATE / AGREEMENT / ID DOCUMENT........................ T22"
-    },
-    {
-     "key": "coida",
-     "label": "COIDA letter of good standing",
-     "snippet": "O WORKMAN’S COMPENSATION REGISTRATION CERTIFICATE ...............................T38"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "C2.2 Bill of Quantities / Schedule of Quantities C20-C21 Yellow"
-    }
-   ]
-  }
- },
  "179185": {
   "status": "ok",
   "docs": [
@@ -10624,56 +10330,6 @@
      "key": "sbd-6.1",
      "label": "SBD 6.1 form",
      "snippet": "SBD 6.1 PREFERENCE POINTS CLAIM FORM IN TERMS OF THE PREFERENTIAL PROCUREMENT REGULATIONS 2022 This preference form must for"
-    }
-   ]
-  }
- },
- "179251": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "MBDs1to9.pdf",
-    "pages": 36,
-    "result": "scanned"
-   },
-   {
-    "title": "Microsoft advert .pdf",
-    "pages": 4,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "• Signed MBD Forms • Valid Tax Pin • CSD report • Quotiation in company letter head 7. EVALUATION IN TERMS OF PPPFA REGULATIONS 2022 (AS AMENDED): This bid will be evaluated and adjudicated according to the 80/20 preference point"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-21T02:49:28.004Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "mbd-3.1",
-     "label": "MBD 3.1 form",
-     "snippet": "• MBD 3.1 / 3.2 / 3.3 (Pricing Schedules). Must be completed in full without uninitialed"
     }
    ]
   }
@@ -11764,44 +11420,6 @@
      "snippet": "(2) Tax Compliance Status PIN / Tax Clearance Certificate"
     }
    ]
-  }
- },
- "179322": {
-  "status": "scanned",
-  "docs": [
-   {
-    "title": "Invitation to Bid - 9-1 - T013-2026-27 Upgrade of Mona Sport Field in Ward 4 - Phase 2.pdf",
-    "pages": 1,
-    "result": "scanned"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-23T02:48:24.770Z",
-  "checklist": {
-   "status": "unreadable",
-   "section": false,
-   "items": []
   }
  },
  "179347": {
@@ -13310,138 +12928,6 @@
      "key": "sbd-7.2",
      "label": "SBD 7.2 form",
      "snippet": "6.1.1 Fully Completed SBD 1, SBD 4, SBD 3.1, SBD 6.1, SBD 7.2 forms."
-    }
-   ]
-  }
- },
- "179449": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "CONSTRUCTION OF 9.4KM OF 600MM DIAMETER PRIMARY BULK GRAVITY PIPELINE WITHIN THE KWAJOBE COMMUNITY WATER SUPPLY SCHEME FOR WARDS 3, 4 & 5 IN JOZINI LOCAL MUNICIPALITY (PHASE 1)-SCMU009-2026-2027.pdf",
-    "pages": 410,
-    "result": "text"
-   },
-   {
-    "title": "410 - Typical Valve Detail.pdf",
-    "pages": 1,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-11-27",
-     "time": "12:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "performance. A Compulsory Briefing Meeting and Site Visit will be held at Gedleza Reservoir Site at 12h00 on 27 November 2026. Prospective tenderers shall meet at the Gedleza Reservoir Site, opposite Zwelinkosi High School (27°28'31.46\"S; 32°13'43.36\"E), Jozini and the briefing will be followed by a site visit."
-   },
-   "cidb_grade": {
-    "value": "7CE",
-    "source": "regex",
-    "snippet": "IPALITY BID No SCMU 009/2026/2027 CIDB GRADING 7CE OR HIGHER BID DESCRIPTION CONSTRUCTION OF 9.4KM OF 600MM DIAMETER PRIMARY BULK GRAVITY PIPELINE WITHIN THE KWAJOBE COMMUNITY WATER SUPPLY SCHEME FOR WARDS 3, 4 & 5 IN JOZINI LOCAL MUNI"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "51% ≥ to ≤100% ownership 2 4 Certified ID Copies / CSD Full Report / Shareholder certificate 0% ≥ to ≤ 50% ownership 0 0 Enterprise owned by Women 51% ≥ to ≤100% ownership 2 4 Certified ID Copies / CSD Full Report /"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-23T13:41:25.338Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "mbd-2",
-     "label": "MBD 2 form",
-     "snippet": "T2.2.3 Tax Compliance Status Letter Requirements (MBD2)"
-    },
-    {
-     "key": "mbd-4",
-     "label": "MBD 4 form",
-     "snippet": "T2.2.12 Declaration of Interest (MBD4)"
-    },
-    {
-     "key": "mbd-5",
-     "label": "MBD 5 form",
-     "snippet": "T2.2.13 Declaration of Procurement above R10 Million (MBD5)"
-    },
-    {
-     "key": "mbd-6.1",
-     "label": "MBD 6.1 form",
-     "snippet": "(MBD6.1) T2.38 T2.2.15 Declaration of Tenderer’s Past Supply Chain Management Practices (MBD8) T2.51 T2.2.16 Certificate"
-    },
-    {
-     "key": "mbd-8",
-     "label": "MBD 8 form",
-     "snippet": "(MBD8) T2.51 T2.2.16 Certificate of Independent Bid Determination (MBD9) T2.54 T2.2.18 Tenderer’s Health and Safety Dec"
-    },
-    {
-     "key": "mbd-9",
-     "label": "MBD 9 form",
-     "snippet": "T2.2.16 Certificate of Independent Bid Determination (MBD9)"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "2) Central Supplier Database (CSD) Full Report not older than 3 months"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "1) A Tax Compliance Status letter (with pin) issued by the South African Revenue"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "5) Valid construction sector B-BBEE certificate"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": "T2.2.5 Details of Registration with CIDB T2.25"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "6) Company Registration Certificate"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "T2.2.2 Registration Certificate,Agreement and ID Document"
-    },
-    {
-     "key": "rates",
-     "label": "Municipal rates account, not in arrears",
-     "snippet": "T2.2.8 Municipal Account/ Rates Settlement"
-    },
-    {
-     "key": "coida",
-     "label": "COIDA letter of good standing",
-     "snippet": "3) Proof of good standing in terms of the COID Act"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": "Bank Rating 16% Experience of Key Personnel 17% Quality Assurance 10% Performance on Previous Similar Contracts 42% TOTAL 100% F."
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "irregularities of any kind in either the Tender Form or the Pricing Schedule, or if the prices"
     }
    ]
   }
@@ -16571,103 +16057,6 @@
      "key": "sbd-6.2",
      "label": "SBD 6.2 form",
      "snippet": "SBD 6.2 DECLARATION CERTIFICATE FOR LOCAL PRODUCTION AND CONTENT FOR DESIGNATED SECTORS This Standard Bidding Document"
-    }
-   ]
-  }
- },
- "179834": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Tender Document Tender AIDC_T05_2026-27 - Standby Generators Maintenance.pdf",
-    "pages": 95,
-    "result": "text"
-   },
-   {
-    "title": "ANNEXURE A - SHE Specification -AIDC_T05_2026_27.pdf",
-    "pages": 21,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": null,
-     "date": "2026-12-07",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "AUTOMOTIVE HUB (JHB) BRIEFING SESSION DATE: 07 December 2026 BRIEFING SESSION TIME: 10:00 AM CLOSING DATE: 21 December 2026 CLOSING TIME: 11:00 AM BID VALIDITY PERIOD: 90 DAYS Compulsory Briefing Session: Yes √ No Briefing Session Venue: Automotive Supplier Park, 30 Helium"
-   },
-   "cidb_grade": {
-    "value": "3EB or 3ME",
-    "source": "regex",
-    "snippet": "2026 BID TITLE: INVITATION TO BIDDERS WITH CIDB GRADING OF 3EB OR 3ME OR HIGHER FOR THE ANNUAL SERVICE AND MAINTENANCE OF DIESEL GENERATORS FOR 36 MONTHS AT THE SUPPLIER PARK DEVELOPMENT COMPANY SOC LTD T/A AIDC FOR THE FOLLOWING DIFFERENT SITES, N"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "dder’s details Company name: Company registration no.: CSD registration no.: Contact person: Tel. number: Cell number: Email address: OVERALL PROJECT COST (excluding VAT) R _______________________ VALUE ADDED TAX (VAT) R ______________________"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-27T02:49:16.362Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "SBD 4 (Bidder’s Disclosure) DISQUALIFIED IF THE DECLARATION IS NOT COMPLETED IN FULL, SUBMITTED AND SIGNED INTEGRITY PAC"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "Specific Goals (refer to SBD 6.1 requirements below) 20"
-    },
-    {
-     "key": "sbd-6.2",
-     "label": "SBD 6.2 form",
-     "snippet": "Bidders who fail to submit valid B-BBEE credentials, SBD 6.2 - Declaration Certification, and claim points on SBD 6.1"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "FORM J REGISTRATION ON THE NATIONAL TREASURY CENTRAL SUPPLIER DATABASE"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "H SARS TAX COMPLIANCE STATUS (TCS) PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "Bidders who fail to submit valid B-BBEE credentials, SBD 6.2 - Declaration Certification, and claim points on SBD 6.1"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": "Bidders copy of CIDB Valid registration Grading with 3EB OR 3ME OR HIGHER (Submit"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "The tenderer will be required to submit a fully priced Pricing Schedule as provided in the tender"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": "➢ A structured and duly signed joint venture or consortium agreement by all"
     }
    ]
   }
@@ -25647,894 +25036,6 @@
    ]
   }
  },
- "180426": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE 28-11-2026...pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "Annexure A 28-11-2026.pdf",
-    "pages": 30,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-08",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "2022. A formal compulsory briefing session will be held on 8 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberley. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CONTE"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:32.207Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180427": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE 28-11-2026.pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "ANNEXURE A - TECHNICAL  SPECIFICATIONS (JAN KEMPDORP CHC HIGH SECURITY FENCE ).pdf",
-    "pages": 5,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-10",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "s 2022. A formal compulsory briefing session will be held on 10 December 2026, 10h00am, Jankempdorp CHC, 1 Andalusia Street, Jankempdorp. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and should be deposited in the Bid Box"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CONTE"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:32.244Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180428": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE 28-11-2026.pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "ANNEXURE A (Technical Specifications for Digital Flouroscopy machine).pdf",
-    "pages": 13,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-07",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "s 2022. A formal compulsory briefing session will be held on 7 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberly. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and s"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:32.245Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180429": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE  28-11-2026.pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "ANNEXURE A - (Specifications for Ceiling Suspension machine for Main X-rays).pdf",
-    "pages": 10,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-07",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "2022. A formal compulsory briefing session will be held on 7 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberly. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and s"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CONTE"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:38.899Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180430": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE   28-11-2026.pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "ANNEXURE A - (Specifications for Ceiling Suspension machine for Ortho clinic).pdf",
-    "pages": 10,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-07",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "2022. A formal compulsory briefing session will be held on 7 December 2026, 10h00am, Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberly. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and s"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:40.968Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180431": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE 28-11-2026.pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "ANNEXURE A - (Specifications for Ceiling Suspension machine for Main X-rays).pdf",
-    "pages": 10,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-10",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "2022. A formal compulsory briefing session will be held on 10 December 2026, 10h00am, Dr Harry Surtie Hospital, Upington. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and should be deposited in the Bid Box situated at"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:42.625Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180432": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID NOTICE 29-11-2026...pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "General Conditions of Contract.pdf",
-    "pages": 15,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-09",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "s 2022. A formal compulsory briefing session will be held on 9 December 2026, 10h00am, Henrietta Stockdale Nursing College Classroom, Memorial Road, Kimberley. The completed bid documents must be placed in a sealed envelope, clearly marked with the Number and the Nature of the Service required and should be dep"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-29T12:36:44.853Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Bidders should present a positive bank guarantee of quoted amount / Bank"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
- "180459": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "BID  NOTICE 01-12-2026.pdf",
-    "pages": 33,
-    "result": "text"
-   },
-   {
-    "title": "ADDENDUM NO.1 01-12-2026...pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-04",
-     "time": "10:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "s 2022. A formal compulsory briefing session will be held on 4 December 2026, 10h00am, on Site, 173 Du Toitspan Road, Kimberley 8301; time and then to the Lyndhurst Boardroom, Robert Mangaliso Sobukwe Hospital, Du Toitspan Road, Kimberley. The completed bid documents must be placed in a sealed envelope, clearly"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "Registration no. Cell / Tel Number E-mail Address CSD Number Initial........ CON"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-01T21:59:26.530Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": " SBD 1 - Invitation  SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the total bid price and required to"
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": " SBD 4 - Declaration of interest"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": " SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": " Full CSD registration report (Not older than fourteen (14) days) of the closure of"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": " Valid Tax Compliance Status PIN"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFID"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": " Certified CIPC/CIPRO Company registration documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": " Certified Copies of Identity Documents of company Directors"
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " Provide a copy of a valid bank rating document from your Banking Institution"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": " SBD 3.1 to 3.3 - Pricing Schedule (If not suitable to bid, bidders will indicate the"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " All bids submitted as a joint venture will be required to present a joint venture"
-    }
-   ]
-  }
- },
  "180467": {
   "status": "ok",
   "docs": [
@@ -27957,99 +26458,6 @@
      "key": "sbd-6.1",
      "label": "SBD 6.1 form",
      "snippet": "1. Bidders need to complete and sign SBD 6.1 to claim points for specific goals. Failure"
-    }
-   ]
-  }
- },
- "180584": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Change Management.pdf",
-    "pages": 48,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "held": false
-    },
-    "source": "regex",
-    "snippet": ": CSD SUPPLIER NUMEBR : Briefing session N/A TENDERER: (Company address and stamp) 2 YOU ARE HEREBY INVITED TO BID FOR REQUIREMENTS OF THE (NAME OF DEPARTMENT/ PUBLIC ENTITY) BID NU"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "DOCUMENTS TO: e-Tenders : CSD SUPPLIER NUMEBR : Briefing session N/A TENDERER: (Company address and stamp) 2 YOU ARE HEREBY INVITED TO BID FOR REQUIREMENTS OF THE (NAME OF D"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-01T21:59:27.391Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": "• SBD 1 (Annexure 1) • SBD 3.3 (Annexure 2) • SBD 4 (Annexure 3) • SBD 6.1 (Annexure 4) 6.1.8 Annexure 5 - General conditions of Pu"
-    },
-    {
-     "key": "sbd-3.3",
-     "label": "SBD 3.3 form",
-     "snippet": "• SBD 3.3 (Annexure 2) • SBD 4 (Annexure 3) • SBD 6.1 (Annexure 4) 6.1.8 Annexure 5 - General conditions of Purchase [fully signed on"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "• SBD 4 (Annexure 3) • SBD 6.1 (Annexure 4) 6.1.8 Annexure 5 - General conditions of Purchase [fully signed on the last page and ini"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "• SBD 6.1 (Annexure 4) 6.1.8 Annexure 5 - General conditions of Purchase [fully signed on the last page and initial on each page] 6"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "6.1.3 Bidders CSD (Central Supplier Database) Report / Number"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "Tax Pin issued by SARS (Tax Clearence Certificate)"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "Valid B-BBEE Certificate (issued by a SANAS accredited"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "6.1.1 Company Registration Documents (CIPC)"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "PRICING SCHEDULE 1. PURPOSE OF THE PRICING SCHEDULE Bidders are required to submit a detailed pricing schedule for the provision of org"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": "6.1.4 Joint Venture Agreement, if applicable"
     }
    ]
   }
@@ -45283,113 +43691,6 @@
    ]
   }
  },
- "181375": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "ATA - RFQ for Electrical Building Maintenance.pdf",
-    "pages": 57,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": false,
-     "date": "2026-12-14",
-     "time": "11:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "07 December 2026 NON-COMPULSORY BRIEFING SESSION Date: 14 December 2026 Tender Briefing Time: 11h00, CAT Venue: MS Teams Meeting ID: 385 085 692 103 304 2 Passcode: ev2oF3xB CLOSING DATE 21 December 2026 CLOSING TIME 11h00, CAT BID SUBMISSION - ONLINE All bid submissions must be made via the e-Submissi"
-   },
-   "cidb_grade": {
-    "value": "2EB",
-    "source": "regex",
-    "snippet": "Construction Industry Development Board (CIDB) grading of 2EB OR higher Bidder to submit proof of registration with Construction Industry Development Board (CIDB) with Grading 2EB OR higher clearly indicating CRS Number [a] ATNS shall verify the activ"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "............................... 23 30. Registration On the CSD ........................................................................... 23 31. Registration Certificates and Accreditation with OEMS Or Professional Bodies 23 SECTION D: STANDARD BIDDING DO"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-07T14:14:28.581Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": "33. SBD 1 - Invitation to Bid (PART A) ............................................................... 24"
-    },
-    {
-     "key": "sbd-3.3",
-     "label": "SBD 3.3 form",
-     "snippet": "(Excluding SBD 3.3 & SBD 6.1) • Phase 1: Administrative Requirements • Phase 2: Mandatory requirements 4.3.3. Parcel B – Price & Specific Goals (P"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "35. SBD 4 – Bidder’s Disclosure ............................. Error! Bookmark not defined."
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "36. SBD 6.1 – Preferential Points Claim Form in Terms of the Preferential"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "24. Central Supplier Database ........................................................................ 22"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "26. SARS Tax Clearance Certificate(S) ............................................................. 22"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "• Valid B‑BBEE Certificate or Sworn Affidavit (for EMEs/QSEs)"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": "Proof of registration with Construction"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "• Companies and Intellectual Property Commission (CIPC) Documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "• ID copies of shareholders • Valid B‑BBEE Certificate or Sworn Affidavit (for EMEs/QSEs) SECTION B: BID EVALUATION PROCESS The bid evaluat"
-    },
-    {
-     "key": "coida",
-     "label": "COIDA letter of good standing",
-     "snippet": "Proof of COIDA compliance (Compensation Fund) OR Registered Mutual Association. Bidder to submit valid Letter of Good Standing with Compensat"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "29. Pricing Schedule ...................................................................................... 23"
-    }
-   ]
-  }
- },
  "181379": {
   "status": "ok",
   "docs": [
@@ -45598,219 +43899,6 @@
      "key": "jv",
      "label": "Joint venture agreement (if you bid as a joint venture)",
      "snippet": "Joint Venture Agreement (If Applicable)"
-    }
-   ]
-  }
- },
- "181382": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Volume 1A - Fire  COC.pdf",
-    "pages": 53,
-    "result": "text"
-   },
-   {
-    "title": "Addendum 01.pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-14",
-     "time": "12:30",
-     "venue": "Rand Airport (FAGM) Main Terminal Building Rand Airport Road Airport Park, Germiston Gauteng, 1419"
-    },
-    "source": "regex",
-    "snippet": "E 07 December 2026 COMPULSORY BRIEFING SESSION/SITE VISIT Venue for the site visit: Rand Airport (FAGM) Main Terminal Building Rand Airport Road Airport Park, Germiston Gauteng, 1419 Date: 14 December 2026 Time: 12h30 – 13h30 COMPULSORY BRIEFING SESSION/SITE VISIT Venue for the site visit: Wonderboom Airp"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "............................... 20 32. Registration On the CSD ........................................................................................ 20 33. Registration Certificates and Accreditation with OEMS Or Professional Bodies 20 SECTION D: STANDA"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-08T14:56:19.279Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": "35. SBD 1 - Invitation to Bid (PART A) ........................................................................... 21"
-    },
-    {
-     "key": "sbd-3.3",
-     "label": "SBD 3.3 form",
-     "snippet": "(Excluding SBD 3.3 & 6.1) • Phase 1: Administrative Requirements • Phase 2: Mandatory requirements 6.1.2. Parcel B – Price & Specific Goals (Ph"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "• Phase 3: SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "26. Central Supplier Database .................................................................................... 19"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "28. SARS Tax Clearance Certificate(S) ........................................................................ 19"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "• Valid B-BBEE Certificate or Sworn Affidavit (for EMEs/QSEs)"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": "CIDB Grading – 2SF or Higher Bidder to submit proof of registration with Construction Industry Development Board (CIDB) Grading 2SF or clearly ind"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "• Companies and Intellectual Property Commission (CIPC) Documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "• ID copies of shareholders • Valid B-BBEE Certificate or Sworn Affidavit (for EMEs/QSEs) 12 | P a g e SECTION B: BID EVALUATION PROCESS"
-    },
-    {
-     "key": "coida",
-     "label": "COIDA letter of good standing",
-     "snippet": "Proof of COIDA compliance (Compensation Fund) OR Registered Mutual Association. Bidder to submit valid Letter of Good Standing with Compensa"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "31. Pricing Schedule ..................................................................................................... 20"
-    }
-   ]
-  }
- },
- "181383": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Addendum 01.pdf",
-    "pages": 2,
-    "result": "text"
-   },
-   {
-    "title": "Volume 1A - Electrical COC.pdf",
-    "pages": 53,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-14",
-     "time": "14:00",
-     "venue": "Wonderboom Airport (FAWB) 122 Linvelt Road Onderstepoort Pretoria (Tshwane) Gauteng, 0110 2.2"
-    },
-    "source": "regex",
-    "snippet": "ing amendment: 2.1 Compulsory Briefing Session/ Site Visit Venue for the site visit: Wonderboom Airport (FAWB) 122 Linvelt Road Onderstepoort Pretoria (Tshwane) Gauteng, 0110 2.2 Date: 14 December 2026 2.3 Time: 14h00 – 15h00 IMPORTANT NOTICE This"
-   },
-   "cidb_grade": {
-    "value": "2EB",
-    "source": "regex",
-    "snippet": "esult in automatic disqualification 8.3.2 CIDB Grading – 2EB or Higher Bidder to submit proof of registration with Construction Industry Development Board (CIDB) Grading 2EB or clearly indicating CRS Number ATNS shall verify the active status on CIDB"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "............................... 20 32. Registration On the CSD ........................................................................................ 20 33. Registration Certificates and Accreditation with OEMS Or Professional Bodies 20 SECTION D: STANDA"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-08T14:56:21.315Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": "35. SBD 1 - Invitation to Bid (PART A) ........................................................................... 21"
-    },
-    {
-     "key": "sbd-3.3",
-     "label": "SBD 3.3 form",
-     "snippet": "(Excluding SBD 3.3 & 6.1) • Phase 1: Administrative Requirements • Phase 2: Mandatory requirements 6.1.2. Parcel B – Price & Specific Goals (Ph"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "• Phase 3: SBD 6.1 - Preference Points Claim Form"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "26. Central Supplier Database .................................................................................... 19"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "28. SARS Tax Clearance Certificate(S) ........................................................................ 19"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "• Valid B-BBEE Certificate or Sworn Affidavit (for EMEs/QSEs)"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": "CIDB Grading – 2EB or Higher Bidder to submit proof of registration with Construction Industry Development Board (CIDB) Grading 2EB or clearly ind"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "• Companies and Intellectual Property Commission (CIPC) Documents"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "• ID copies of shareholders • Valid B-BBEE Certificate or Sworn Affidavit (for EMEs/QSEs) 12 | P a g e SECTION B: BID EVALUATION PROCESS"
-    },
-    {
-     "key": "coida",
-     "label": "COIDA letter of good standing",
-     "snippet": "Proof of COIDA compliance (Compensation Fund) OR Registered Mutual Association. Bidder to submit valid Letter of Good Standing with Compensa"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "31. Pricing Schedule ..................................................................................................... 20"
     }
    ]
   }
@@ -57544,71 +55632,6 @@
    ]
   }
  },
- "182208": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFQ 106 -26  Risk Assessment 2026.pdf",
-    "pages": 36,
-    "result": "text"
-   },
-   {
-    "title": "TOR  for a Risk Assessment 2026 Dec.pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "PARTY MUST SUBMIT A SEPARATE TCS CERTIFICATE / PIN / CSD NUMBER. 2.6 WHERE NO TCS PIN IS AVAILABLE BUT THE BIDDER IS REGISTERED ON THE CENTRAL SUPPLIER DATABASE (CSD), A CSD NUMBER MUST BE PROVIDED. 2.7 NO BIDS WILL BE CONSIDERED FROM PERSONS IN THE"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-14T20:01:54.916Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": "SBD1 2 1 PRICING SCHEDULE ...................................................................................................."
-    },
-    {
-     "key": "sbd-3.1",
-     "label": "SBD 3.1 form",
-     "snippet": "SBD 3.1…"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "SBD 4 BIDDER’S DISCLOSURE 1. PURPOSE OF THE FORM 1.1 Any person (natural or juristic) may make an offer or offers in"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "SBD 6.1…"
-    }
-   ]
-  }
- },
  "182209": {
   "status": "ok",
   "docs": [
@@ -57721,56 +55744,6 @@
      "key": "professional",
      "label": "Professional registration (SAICA)",
      "snippet": "registration with SAICA 7-9 years registration with SAICA 4-6 years registration with SAICA 0-3 years registration with SAICA"
-    }
-   ]
-  }
- },
- "182210": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Specification.pdf",
-    "pages": 1,
-    "result": "scanned"
-   },
-   {
-    "title": "Standard Bidding Document(SBD6.1) new.pdf",
-    "pages": 6,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "ip percentage (CIPC), BBBEE Certificate / Sworn Affidavit, CSD full detail report to show substantiate ownership equity. ii. Women: - attach company registration document which shows ownership percentage (CIPC), BBBEE Certificate, BBBEE Certificate / Swo"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-14T20:01:55.192Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "STANDARD BIDDING DOCUMENT (SBD6.1)"
     }
    ]
   }
@@ -66597,108 +64570,6 @@
      "key": "bbbee",
      "label": "B-BBEE certificate or sworn affidavit",
      "snippet": "75% - 100% 4 CSD or Sworn Affidavit"
-    }
-   ]
-  }
- },
- "182383": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "SCMU011-2026-2027 ADVERT.pdf",
-    "pages": 1,
-    "result": "text"
-   },
-   {
-    "title": "SCMU011-2026-2027 Mabheshini Phase Three Electrification of 22 new connections.pdf",
-    "pages": 192,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": null,
-     "date": null,
-     "time": "09:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "RITERIA POINTS BRIEFING AND TIME ENQUIRES SYSTEM SCMU011/2026/2028- 1. Company Relevant 30% CONSTRUCTION OF Experience. 13 January 2027, 20 January 2027 Mr. V. Khumalo MABHESHWINI 09:00am at (Wedn"
-   },
-   "cidb_grade": {
-    "value": "3EP",
-    "source": "regex",
-    "snippet": "IOD OF 3 MONTHS (bank rating) CIDB CATEGORY :3EP 4. Availability of qualified 15% PE OR HIGHER construction personnel 5, Method statement 15% Minimum Functional Score = 70% Tender documents can be downloaded from the Nationa"
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "ck People 51% ≥ to ≤100% ownership 4 Certified ID Copies / CSD Full Report / Shareholder certificate 0% ≥ to ≤ 50% ownership 0 Enterprise owned by Women 51% ≥ to ≤100% ownership 4 Certified ID Copies / CSD Full Report / Shareholder certificate 0% ≥ to ≤ 5"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:41.510Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "mbd-4",
-     "label": "MBD 4 form",
-     "snippet": "MBD 4 R: DECLARATION OF INTEREST UMKHANYAKUDE DISTRICT MUNICIPALITY 1. No bid will be accepted from persons in the"
-    },
-    {
-     "key": "mbd-6.1",
-     "label": "MBD 6.1 form",
-     "snippet": "price and 20 points to Special Goals (MBD 6.1) in terms of UKDM SCM Policy."
-    },
-    {
-     "key": "mbd-7.2",
-     "label": "MBD 7.2 form",
-     "snippet": "MBD 7.2 WITNESSES 1. ............................................ 2. ........................................... ....."
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "Has the CSD Supplier Number and Unique Registration"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "Is a valid Tax Clearance Status Verification Pin attached to the"
-    },
-    {
-     "key": "cidb",
-     "label": "CIDB registration",
-     "snippet": " Details of Registration with CIDB ....................................................................................... "
-    },
-    {
-     "key": "coida",
-     "label": "COIDA letter of good standing",
-     "snippet": " Workmen's Compensation Registration Certificate ........................................................... "
-    },
-    {
-     "key": "bank",
-     "label": "Bank confirmation letter",
-     "snippet": " COPY OF CANCELLED CHEQUE FOR COMPANY OR LETTER FROM THE BANK"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "- Pricing schedule(s); - Filled in task directive/proposal; - Preference claims for Broad Based Black Economic Empowerment Status Le"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": " Joint Venture Agreement and Power of attorney in case of Joint Ventures .................. ....."
     }
    ]
   }
@@ -77494,44 +75365,6 @@
    "items": []
   }
  },
- "182608": {
-  "status": "scanned",
-  "docs": [
-   {
-    "title": "NST26-028RFQ.pdf",
-    "pages": 65,
-    "result": "scanned"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-17T10:34:42.470Z",
-  "checklist": {
-   "status": "unreadable",
-   "section": false,
-   "items": []
-  }
- },
  "182609": {
   "status": "ok",
   "docs": [
@@ -81491,38 +79324,6 @@
    ]
   }
  },
- "182880": {
-  "status": "no-pdf",
-  "docs": [],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-20T09:44:59.073Z",
-  "checklist": {
-   "status": "unreadable",
-   "section": false,
-   "items": []
-  }
- },
  "182881": {
   "status": "no-pdf",
   "docs": [],
@@ -81651,6 +79452,1155 @@
    }
   },
   "extracted_at": "2026-12-20T09:44:59.074Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182891": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Publication of Names of Bidders iro advertised Competitive Bids Rev 6 - 07 May 2026 EMD Spares.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:03.273Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182892": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Publication of Names of Bidders iro advertised Competitive Bids Rev 6 - 07 May 2026 RPLL&T.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:03.317Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182911": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "2026 WCCETC Supplier Database Tender.pdf",
+    "pages": 7,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "ax compliant, registered on the Central Supplier Database (CSD) and other documents as listed below Database details Registration period: Approved suppliers stay on the database for the 3 financial years, subject to the annual update and the conditions be"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:15.638Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "• Central Supplier Database (CSD) report"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "• Valid tax compliance status (PIN) and VAT registration certificate, if"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "• A valid B-BBEE certificate or a valid B-BBEE affidavit"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "Mandatory documents • Company registration documents"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "• Proof of address or municipal account (not older than 3 months)"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": "• Bank confirmation letter (not older than 3 months)"
+    }
+   ]
+  }
+ },
+ "182915": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Letter to Extend Validity Period of Tender - Cleaning MOU.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:00.024Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182921": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Professional Consulting Engineers - Tender.pdf",
+    "pages": 79,
+    "result": "text"
+   },
+   {
+    "title": "Professional Consulting Engineers - Advert.pdf",
+    "pages": 1,
+    "result": "scanned"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "e) • Must be registered on the Central Suppliers Database (CSD) of government. • All MBD Forms must be completed and signed. Failure to complete and sign MBD forms will result in the bidder being deemed non-responsive and will lead to disquali"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:04.277Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "mbd-1",
+     "label": "MBD 1 form",
+     "snippet": "MBD 1: Invitation to bid and terms of conditions for bidding"
+    },
+    {
+     "key": "mbd-4",
+     "label": "MBD 4 form",
+     "snippet": "MBD 4: Declaration of Interest"
+    },
+    {
+     "key": "mbd-8",
+     "label": "MBD 8 form",
+     "snippet": "MBD 8: Declaration of Bidders past Supply Chain Management Practices"
+    },
+    {
+     "key": "mbd-9",
+     "label": "MBD 9 form",
+     "snippet": "MBD 9: Certificate of Independent Bid Determination"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "• Must be registered on the Central Suppliers Database (CSD) of government."
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "• Service Providers whose Tax matters are in order with SARS. (A valid tax compliance pin"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "Schedule 1D: Municipal bill (or Sworn Affidavit or a Lease Agreement when renting)"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": "Copies of qualifications, certificates, Identity Documents MUST BE CERTIFIED and"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "elected to lease or rent a property or offices including the municipal account."
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "errors made by the appointed Engineer in his overall design, Bill of Quantities, Specifications,"
+    },
+    {
+     "key": "professional",
+     "label": "Professional registration (ECSA)",
+     "snippet": "Schedule 1A: Engineering Council South Africa (ECSA) Registration."
+    }
+   ]
+  }
+ },
+ "182923": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Tender Document  - Consultants 2026.pdf",
+    "pages": 64,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": null,
+     "time": null,
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "• Failure to attend compulsory briefing meetings, if any. • The Tender has not been properly signed by a party having the authority to do so, according to the Form C – “Authority for Signatory” • No authority for signatory submitted. • Particulars required in respect of the Tender have not been provided – non-compl"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "s must be attached. Service providers must be registered at central supplier database (CSD). NOTE TO BIDDERS ON BID CONDITIONS: • The Supply Chain Management Policy of Emakhazeni Local Municipality will apply. The Council reserves the right not to accept"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:13.199Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "• The Master Registration Number and Tax compliance status PIN to enable the municipality to verify"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "• Non submission of company registration certificates."
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": "(2) In case of Joint Venture – the Joint Venture Agreement."
+    }
+   ]
+  }
+ },
+ "182925": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Tracking Device - Advert.pdf",
+    "pages": 1,
+    "result": "scanned"
+   },
+   {
+    "title": "Tracking Tender.pdf",
+    "pages": 81,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": null,
+     "time": "02:17",
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "ation session No compulsory clarification meeting will be held. 2.17. Awards to tenderers who are not the highest ranked 2.17.1. Normally the tenderer that scores the highest number of adjudication points must be recommended for acceptance, unless objective criteria stated in bid document justify the acceptan"
+   },
+   "cidb_grade": {
+    "value": "4CE",
+    "source": "regex",
+    "snippet": "Only those tenderers who are registered with the CIDB, for 4CE or higher class of construction work, are eligible to have their tenders evaluated. Joint Ventures are eligible to submit tenders provided that: 1. every member of the joint venture is regist"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "on Number: Telephone: Delivery Period Fax: CSD Registration number Email: Representative appointed by resolution: Starting Date:11 December 2026 Closing Date: 27 January 2027 Closing Time: 10:00 am Contact the SCM Unit on advice"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:04.865Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "mbd-1",
+     "label": "MBD 1 form",
+     "snippet": "1 Invitation to bid (MBD 1) 18 – 19"
+    },
+    {
+     "key": "mbd-2",
+     "label": "MBD 2 form",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 20"
+    },
+    {
+     "key": "mbd-3.2",
+     "label": "MBD 3.2 form",
+     "snippet": "Pricing schedule – firm prices (Procurement of Service) (MBD 3.2)"
+    },
+    {
+     "key": "mbd-4",
+     "label": "MBD 4 form",
+     "snippet": "Declaration of interest – Employees in the service of the State(MBD 4) 22 – 25"
+    },
+    {
+     "key": "mbd-5",
+     "label": "MBD 5 form",
+     "snippet": "5 Declaration for procurement above R 10 million (all taxes included) (MBD 5) 26"
+    },
+    {
+     "key": "mbd-6.1",
+     "label": "MBD 6.1 form",
+     "snippet": "6 Preference points claim form in terms of the preferential procurement regulations 2022 (MBD 6.1) 27 – 30"
+    },
+    {
+     "key": "mbd-7.2",
+     "label": "MBD 7.2 form",
+     "snippet": "7 Contract form – Procurement of Services (MBD 7.2) 31 – 32"
+    },
+    {
+     "key": "mbd-8",
+     "label": "MBD 8 form",
+     "snippet": "8 Declaration of bidder’s past supply chain management practices (MBD 8) 33 – 34"
+    },
+    {
+     "key": "mbd-9",
+     "label": "MBD 9 form",
+     "snippet": "Certificate of independent bid determination (MBD 9) 35"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "18 CSD Registration Report 55"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 20"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "25 CIPC Certificate / Certificate of Incorporation 65"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "10 Declaration on state of municipal accounts at all municipalities of the bidder (SCM 1) 36"
+    },
+    {
+     "key": "coida",
+     "label": "COIDA letter of good standing",
+     "snippet": "23 Letter of Good Standing COIDA 63"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "Pricing schedule – firm prices (Procurement of Service) (MBD 3.2)"
+    }
+   ]
+  }
+ },
+ "182926": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Boiler Maker_ Welding Advert.pdf",
+    "pages": 1,
+    "result": "scanned"
+   },
+   {
+    "title": "Boiler Maker_Welding.pdf",
+    "pages": 63,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "tion Number: Telephone: Delivery Period Fax: CSD Registration number Email: Representative appointed by resolution: Starting Date:11 December 2026 Closing Date: 27 January 2027 Closing Time:"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:06.365Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "mbd-1",
+     "label": "MBD 1 form",
+     "snippet": "1 Invitation to bid (MBD 1) 17-18"
+    },
+    {
+     "key": "mbd-2",
+     "label": "MBD 2 form",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "mbd-3.1",
+     "label": "MBD 3.1 form",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    },
+    {
+     "key": "mbd-4",
+     "label": "MBD 4 form",
+     "snippet": "Declaration of interest – Employees in the service of the State (MBD 4) 20-23"
+    },
+    {
+     "key": "mbd-5",
+     "label": "MBD 5 form",
+     "snippet": "4 Declaration for procurement above R 10 million (all taxes included) (MBD 5) 24"
+    },
+    {
+     "key": "mbd-6.1",
+     "label": "MBD 6.1 form",
+     "snippet": "5 Preference points claim form in terms of the preferential procurement regulations 2011 (MBD 6.1) 25-28"
+    },
+    {
+     "key": "mbd-6.2",
+     "label": "MBD 6.2 form",
+     "snippet": "6 Local Content (MBD 6.2) 29 7 Contract form – Procurement of Services (MBD 7.2) 30-31 8 Declaration of bidder’s past supply chain management pract"
+    },
+    {
+     "key": "mbd-7.1",
+     "label": "MBD 7.1 form",
+     "snippet": "7. CONTRACT FORM – PURCHASES (MBD 7.1)"
+    },
+    {
+     "key": "mbd-7.2",
+     "label": "MBD 7.2 form",
+     "snippet": "7 Contract form – Procurement of Services (MBD 7.2) 30-31"
+    },
+    {
+     "key": "mbd-8",
+     "label": "MBD 8 form",
+     "snippet": "8 Declaration of bidder’s past supply chain management practices (MBD 8) 32-33"
+    },
+    {
+     "key": "mbd-9",
+     "label": "MBD 9 form",
+     "snippet": "Certificate of independent bid determination (MBD 9) 34"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "1 CSD report 60 2 Company profile 61 3 Tax Clearance Status Pin 62 5 Municipal Accounts 63 NOT FO"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE [TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFIDAVIT Yes"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "26. CIPC CERTIFICATE / CERTIFICATE OF INCORPORATION"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "10 Declaration on state of municipal accounts at all municipalities of the bidder (SCM 1) 35"
+    },
+    {
+     "key": "coida",
+     "label": "COIDA letter of good standing",
+     "snippet": "17 Letter of Good Standing (COIDA) 43"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    }
+   ]
+  }
+ },
+ "182927": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Boiler Maker_Welding.pdf",
+    "pages": 63,
+    "result": "text"
+   },
+   {
+    "title": "Boiler Maker_ Welding Advert.pdf",
+    "pages": 1,
+    "result": "scanned"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "tion Number: Telephone: Delivery Period Fax: CSD Registration number Email: Representative appointed by resolution: Starting Date:11 December 2026 Closing Date: 27 January 2027 Closing Time:"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:09.064Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "mbd-1",
+     "label": "MBD 1 form",
+     "snippet": "1 Invitation to bid (MBD 1) 17-18"
+    },
+    {
+     "key": "mbd-2",
+     "label": "MBD 2 form",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "mbd-3.1",
+     "label": "MBD 3.1 form",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    },
+    {
+     "key": "mbd-4",
+     "label": "MBD 4 form",
+     "snippet": "Declaration of interest – Employees in the service of the State (MBD 4) 20-23"
+    },
+    {
+     "key": "mbd-5",
+     "label": "MBD 5 form",
+     "snippet": "4 Declaration for procurement above R 10 million (all taxes included) (MBD 5) 24"
+    },
+    {
+     "key": "mbd-6.1",
+     "label": "MBD 6.1 form",
+     "snippet": "5 Preference points claim form in terms of the preferential procurement regulations 2011 (MBD 6.1) 25-28"
+    },
+    {
+     "key": "mbd-6.2",
+     "label": "MBD 6.2 form",
+     "snippet": "6 Local Content (MBD 6.2) 29 7 Contract form – Procurement of Services (MBD 7.2) 30-31 8 Declaration of bidder’s past supply chain management pract"
+    },
+    {
+     "key": "mbd-7.1",
+     "label": "MBD 7.1 form",
+     "snippet": "7. CONTRACT FORM – PURCHASES (MBD 7.1)"
+    },
+    {
+     "key": "mbd-7.2",
+     "label": "MBD 7.2 form",
+     "snippet": "7 Contract form – Procurement of Services (MBD 7.2) 30-31"
+    },
+    {
+     "key": "mbd-8",
+     "label": "MBD 8 form",
+     "snippet": "8 Declaration of bidder’s past supply chain management practices (MBD 8) 32-33"
+    },
+    {
+     "key": "mbd-9",
+     "label": "MBD 9 form",
+     "snippet": "Certificate of independent bid determination (MBD 9) 34"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "1 CSD report 60 2 Company profile 61 3 Tax Clearance Status Pin 62 5 Municipal Accounts 63 NOT FO"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE [TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFIDAVIT Yes"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "26. CIPC CERTIFICATE / CERTIFICATE OF INCORPORATION"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "10 Declaration on state of municipal accounts at all municipalities of the bidder (SCM 1) 35"
+    },
+    {
+     "key": "coida",
+     "label": "COIDA letter of good standing",
+     "snippet": "17 Letter of Good Standing (COIDA) 43"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    }
+   ]
+  }
+ },
+ "182928": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Auto Electrical Advert.pdf",
+    "pages": 1,
+    "result": "scanned"
+   },
+   {
+    "title": "Auto Electrical Tender.pdf",
+    "pages": 63,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "tion Number: Telephone: Delivery Period Fax: CSD Registration number Email: Representative appointed by resolution: Starting Date: 24 July 2026 Closing Date: 07 August 2026 Closing Time: 12:00"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:09.549Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "mbd-1",
+     "label": "MBD 1 form",
+     "snippet": "1 Invitation to bid (MBD 1) 17-18"
+    },
+    {
+     "key": "mbd-2",
+     "label": "MBD 2 form",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "mbd-3.1",
+     "label": "MBD 3.1 form",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    },
+    {
+     "key": "mbd-4",
+     "label": "MBD 4 form",
+     "snippet": "Declaration of interest – Employees in the service of the State(MBD 4) 20-23"
+    },
+    {
+     "key": "mbd-5",
+     "label": "MBD 5 form",
+     "snippet": "4 Declaration for procurement above R 10 million (all taxes included) (MBD 5) 24"
+    },
+    {
+     "key": "mbd-6.1",
+     "label": "MBD 6.1 form",
+     "snippet": "5 Preference points claim form in terms of the preferential procurement regulations 2011 (MBD 6.1) 25-28"
+    },
+    {
+     "key": "mbd-6.2",
+     "label": "MBD 6.2 form",
+     "snippet": "6 Local Content (MBD 6.2) 29 7 Contract form – Construction works (MBD 7.2) 30-31 8 Declaration of bidder’s past supply chain management practices"
+    },
+    {
+     "key": "mbd-7.1",
+     "label": "MBD 7.1 form",
+     "snippet": "7. CONTRACT FORM – PURCHASES (MBD 7.1)"
+    },
+    {
+     "key": "mbd-7.2",
+     "label": "MBD 7.2 form",
+     "snippet": "7 Contract form – Construction works (MBD 7.2) 30-31"
+    },
+    {
+     "key": "mbd-8",
+     "label": "MBD 8 form",
+     "snippet": "8 Declaration of bidder’s past supply chain management practices (MBD 8) 32-33"
+    },
+    {
+     "key": "mbd-9",
+     "label": "MBD 9 form",
+     "snippet": "Certificate of independent bid determination (MBD 9) 34"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "1 CSD Report 60 2 Company Profile 61 3 Tax Clearance Status Pin 62 5 Municipal Accounts 63 NOT FOR SUBMISSION PURPOSES 3"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE [TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFIDAVIT Yes"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "26. CIPC CERTIFICATE / CERTIFICATE OF INCORPORATION"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "10 Declaration on state of municipal accounts at all municipalities of the bidder (SCM 1) 35"
+    },
+    {
+     "key": "coida",
+     "label": "COIDA letter of good standing",
+     "snippet": "17 Letter of Good Standing (COIDA) 43"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    }
+   ]
+  }
+ },
+ "182929": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Tender Document - Hydraulic repairs.pdf",
+    "pages": 65,
+    "result": "text"
+   },
+   {
+    "title": "Hydraulic Advert.pdf",
+    "pages": 1,
+    "result": "scanned"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "tion Number: Telephone: Delivery Period Fax: CSD Registration number Email: Representative appointed by resolution: Starting Date: 11 December 2026 Closing Date: 27 January 2027 Closing Time: 10:"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:10.848Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "mbd-1",
+     "label": "MBD 1 form",
+     "snippet": "1 Invitation to bid (MBD 1) 17-18"
+    },
+    {
+     "key": "mbd-2",
+     "label": "MBD 2 form",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "mbd-3.1",
+     "label": "MBD 3.1 form",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    },
+    {
+     "key": "mbd-4",
+     "label": "MBD 4 form",
+     "snippet": "Declaration of interest – Employees in the service of the State (MBD 4) 20-23"
+    },
+    {
+     "key": "mbd-5",
+     "label": "MBD 5 form",
+     "snippet": "4 Declaration for procurement above R 10 million (all taxes included) (MBD 5) 24"
+    },
+    {
+     "key": "mbd-6.1",
+     "label": "MBD 6.1 form",
+     "snippet": "5 Preference points claim form in terms of the preferential procurement regulations 2011 (MBD 6.1) 25-28"
+    },
+    {
+     "key": "mbd-6.2",
+     "label": "MBD 6.2 form",
+     "snippet": "6 Local Content (MBD 6.2) 29 7 Contract form – Procurement of Service (MBD 7.2) 30-31 8 Declaration of bidder’s past supply chain management practi"
+    },
+    {
+     "key": "mbd-7.1",
+     "label": "MBD 7.1 form",
+     "snippet": "7. CONTRACT FORM – PURCHASES (MBD 7.1)"
+    },
+    {
+     "key": "mbd-7.2",
+     "label": "MBD 7.2 form",
+     "snippet": "7 Contract form – Procurement of Service (MBD 7.2) 30-31"
+    },
+    {
+     "key": "mbd-8",
+     "label": "MBD 8 form",
+     "snippet": "8 Declaration of bidder’s past supply chain management practices (MBD 8) 32-33"
+    },
+    {
+     "key": "mbd-9",
+     "label": "MBD 9 form",
+     "snippet": "Certificate of independent bid determination (MBD 9) 34"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "1 CSD Report 62 2 Company Profile 63 3 Tax Clearance Status Pin 64 5 Municipal Accounts 65 3 (PART A) TENDER NO"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "2 Original tax clearance certificate requirements (MBD 2) 19"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERTIFICATE [TICK APPLICABLE BOX] Yes No B-BBEE STATUS LEVEL SWORN AFFIDAVIT Yes"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "26. CIPC CERTIFICATE / CERTIFICATE OF INCORPORATION"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "10 Declaration on state of municipal accounts at all municipalities of the bidder (SCM 1) 35"
+    },
+    {
+     "key": "coida",
+     "label": "COIDA letter of good standing",
+     "snippet": "17 Letter of Good Standing (COIDA) 43"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "3. PRICING SCHEDULE – FIRM PRICES (CONSTRUCTION WORKS) (MBD 3.1)"
+    }
+   ]
+  }
+ },
+ "182930": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Tender Document  - Re-Advertising Agencies.pdf",
+    "pages": 60,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "compulsory": true,
+     "date": null,
+     "time": null,
+     "venue": null
+    },
+    "source": "regex",
+    "snippet": "gnatory.” F.2.2 No compulsory clarification meeting: F.2.3 No late, faxed, emailed or other form of tender will be accepted. Completed tenders in Black ink in sealed envelopes and clearly marked “Project No: ELM 26-27/10/04: “Re-Advert: APPOINTMENT OF A PANEL OF ADVERTISING AGENCIES FOR A PERIOD OF THIRTY-SIX"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "s must be attached. Service providers must be registered at central supplier database (CSD). NOTE TO BIDDERS ON BID CONDITIONS: • The Supply Chain Management Policy of Emakhazeni Local Municipality will apply. The Council reserves the right not to accept"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:13.661Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "• The Master Registration Number and Tax compliance status PIN to enable the municipality to verify"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "• Non submission of company registration certificates."
+    },
+    {
+     "key": "jv",
+     "label": "Joint venture agreement (if you bid as a joint venture)",
+     "snippet": "(2) In case of Joint Venture – the Joint Venture Agreement."
+    }
+   ]
+  }
+ },
+ "182931": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Tender Cancellation Letter - E2862GCDGXDUV.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:13:00.023Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "182932": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Tender Cancellation Letter -E3786GXMPDUV.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-21T11:12:59.999Z",
   "checklist": {
    "status": "none-found",
    "section": false,
