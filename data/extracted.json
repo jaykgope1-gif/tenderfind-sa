@@ -58971,76 +58971,6 @@
    ]
   }
  },
- "182273": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Q2026 16 Design layout print and delivery of calendars desktop pads and diaries.pdf",
-    "pages": 33,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "3 5 2 1. Company registration certificate/ CSD report 2. ID copies/CSD Report 3. ID copies/CSD report 4. Medical Certificate Specific goals points: 5.The promotion of enterprises located in Amajuba District 5 5. Municipal rates a"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:41.523Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "• Copy of CSD (Central Supplier Database)."
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "• Printed copy of SARS Tax Pin for further verification."
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "• Copy of company registration documents."
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "• Certified ID copies of all members/directors of company or sole proprietor"
-    },
-    {
-     "key": "rates",
-     "label": "Municipal rates account, not in arrears",
-     "snippet": "• Copy of current municipal account for all Director/s and Company, not owing more than 90"
-    },
-    {
-     "key": "jv",
-     "label": "Joint venture agreement (if you bid as a joint venture)",
-     "snippet": "• For Joint Venture Agreements, attach the CK’s of each of the joint venture members (if"
-    }
-   ]
-  }
- },
  "182274": {
   "status": "ok",
   "docs": [
@@ -59472,112 +59402,6 @@
      "key": "psira",
      "label": "PSIRA registration",
      "snippet": "Industry Regulatory Authority (PSIRA),"
-    }
-   ]
-  }
- },
- "182281": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFQJW74BZ2026 -Supply and Delivery of Welding Gas and Consumables.pdf",
-    "pages": 30,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": null,
-     "date": null,
-     "time": null,
-     "venue": "DATE:"
-    },
-    "source": "regex",
-    "snippet": "gov.za/) COMPOLSORY BRIEFING SESSION - VENUE: DATE: TIME: CONTACT PERSON SUPPLY CHAIN MANAGEMENT Name: Baxolile Zulu Tel: 011 688 1452 Email: Baxolile.zulu@jwater.co.za CONTACT PERSON END USER DEPARTMENT Name: Tel No: Email: Name of Bidder: ..............................................................."
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "t the e submission process. 5. Supplier login 6. Use your CSD Credentials to Login. Contact CSD on (csd@treasury.gov.za) in case you forgot your login credentials. “My profile should show if you have logged in successfully”. 7. select supplier. 8. check t"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:45.283Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "mbd-3.1",
-     "label": "MBD 3.1 form",
-     "snippet": "MBD 3.1 PRICING SCHEDULE – FIRM PRICES (PURCHASES) NOTE: ONLY FIRM PRICES WILL BE ACCEPTED. NON-FIRM PRICES (INCLUD"
-    },
-    {
-     "key": "mbd-4",
-     "label": "MBD 4 form",
-     "snippet": "form (MBD 4) COMPULSORY 5 Declaration of Bidders past supply chain management practices (MBD 8) COMPULSORY 6 Certificate of In"
-    },
-    {
-     "key": "mbd-6.1",
-     "label": "MBD 6.1 form",
-     "snippet": "(MBD 6.1) COMPULSORY 9 Company registration documents with ID copies of directors / shareholders. COMPULSORY"
-    },
-    {
-     "key": "mbd-8",
-     "label": "MBD 8 form",
-     "snippet": "practices (MBD 8) COMPULSORY 6 Certificate of Independent Proposal Determination (MBD 9) COMPULSORY 7 Proof of CSD registration /MA"
-    },
-    {
-     "key": "mbd-9",
-     "label": "MBD 9 form",
-     "snippet": "Proposal Determination (MBD 9)"
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "Proof of CSD registration /MAAA"
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "1 Original Valid Tax Clearance"
-    },
-    {
-     "key": "bbbee",
-     "label": "B-BBEE certificate or sworn affidavit",
-     "snippet": "BBBEE certificate /affidavit"
-    },
-    {
-     "key": "company",
-     "label": "Company registration documents (CIPC)",
-     "snippet": "9 Company registration documents with ID copies of directors / shareholders. COMPULSORY Directors: Ms Dineo Majavu (Ch"
-    },
-    {
-     "key": "id",
-     "label": "Certified ID copies (owners or directors)",
-     "snippet": "documents with ID copies of directors / shareholders. COMPULSORY Directors: Ms Dineo Majavu (Chairperson), Mr Ntshavheni Muk"
-    },
-    {
-     "key": "rates",
-     "label": "Municipal rates account, not in arrears",
-     "snippet": "Municipal rates and taxes (Must"
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "PRICING SCHEDULE – FIRM PRICES"
     }
    ]
   }
@@ -62561,38 +62385,6 @@
    "items": []
   }
  },
- "182341": {
-  "status": "no-pdf",
-  "docs": [],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-17T10:34:42.497Z",
-  "checklist": {
-   "status": "unreadable",
-   "section": false,
-   "items": []
-  }
- },
  "182342": {
   "status": "ok",
   "docs": [
@@ -62892,51 +62684,6 @@
    "status": "unreadable",
    "section": false,
    "items": []
-  }
- },
- "182349": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFQ for Hydro water.pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "HISTORICALLY DISADVANTAGED INDIVIDUALS 5 SHARE REGISTER / CSD REPORT 51% OWNED BLACK WOMEN 5 SHARE REGISTER /CSD REPORT REQUEST FOR QUOTATION (RFQ) FORM 5.1.3_TEM_RequestforQuotation_V4.0_20230317 Unit File Number_Document Type_Document Description_Ve"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-17T10:34:42.497Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "2. Quotations: to be accompanied by SBD 4 AND 6.1 forms, Proof of specific goals where applicable, the"
-    }
-   ]
   }
  },
  "182350": {
@@ -66830,38 +66577,6 @@
    "items": []
   }
  },
- "182430": {
-  "status": "no-pdf",
-  "docs": [],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-17T10:34:42.511Z",
-  "checklist": {
-   "status": "unreadable",
-   "section": false,
-   "items": []
-  }
- },
  "182431": {
   "status": "ok",
   "docs": [
@@ -66979,66 +66694,6 @@
      "key": "bbbee",
      "label": "B-BBEE certificate or sworn affidavit",
      "snippet": "B-BBEE STATUS LEVEL VERIFICATION CERT"
-    }
-   ]
-  }
- },
- "182433": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFQ For Appointment of a Disaster Recovery .pdf",
-    "pages": 13,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "returnable documents listed on the cover page of this RFQ (CSD report, valid SARS Tax Compliance PIN, signed SBD 4 and SBD 6.1). Phase 2 Mandatory minimum requirements (Pass / Fail) The proposed expert for each Lot must meet ALL the mandatory minimum r"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:46.956Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "RFQ (CSD report, valid SARS Tax Compliance PIN, signed SBD 4 and SBD 6.1)."
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "RFQ (CSD report, valid SARS Tax Compliance PIN, signed SBD 4 and SBD 6.1)."
-    },
-    {
-     "key": "csd",
-     "label": "CSD registration report (your MAAA supplier number)",
-     "snippet": "RFQ (CSD report, valid SARS Tax Compliance PIN, signed SBD 4 and SBD 6.1)."
-    },
-    {
-     "key": "tax",
-     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
-     "snippet": "RFQ (CSD report, valid SARS Tax Compliance PIN, signed SBD 4 and SBD 6.1)."
     }
    ]
   }
@@ -68912,60 +68567,6 @@
    "items": []
   }
  },
- "182470": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "IDT-HO-ICT-MIGRATION-15 DECEMBER 2026.pdf",
-    "pages": 15,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:47.273Z",
-  "checklist": {
-   "status": "found",
-   "section": true,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "SBD 4 BIDDER’S DISCLOSURE 1. PURPOSE OF THE FORM Any person (natural or juristic) may make an offer or offers in terms of t"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "Procurement Regulations, 2022, as set out in SBD 6.1."
-    },
-    {
-     "key": "pricing",
-     "label": "Pricing schedule or bill of quantities",
-     "snippet": "10. PRICING SCHEDULE Bidders must complete the pricing schedule below (amounts in ZAR) and attach a detailed cost breakdown per"
-    }
-   ]
-  }
- },
  "182471": {
   "status": "ok",
   "docs": [
@@ -69184,55 +68785,6 @@
    "status": "unreadable",
    "section": false,
    "items": []
-  }
- },
- "182474": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "IDT-HO-ICT-PRF DraaS-15-12-2026.pdf",
-    "pages": 16,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:48.847Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "SBD 4 BIDDER’S DISCLOSURE 1. PURPOSE OF THE FORM Any person (natural or juristic) may make an offer or offers in terms of t"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "marked (M) in Section 3; and (3) price and specific goals in terms of SBD 6.1. Only bidders"
-    }
-   ]
   }
  },
  "182475": {
@@ -69482,55 +69034,6 @@
      "key": "sbd-6.1",
      "label": "SBD 6.1 form",
      "snippet": "(SBD 6.1) PREFERENCE POINTS CLAIM FORM IN TERMS OF THE PREFERENTIAL PROCUREMENT REGULATIONS 2022 This preference form must form"
-    }
-   ]
-  }
- },
- "182480": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "IDT-HO-ICT-SHAREPOINT ONLINE SERVICES-15-12-2026.pdf",
-    "pages": 12,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:48.987Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "SBD 4 BIDDER’S DISCLOSURE 1. PURPOSE OF THE FORM Any person (natural or juristic) may make an offer or offers in terms of t"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "SBD 6.1 PREFERENCE POINTS CLAIM FORM IN TERMS OF THE PREFERENTIAL PROCUREMENT REGULATIONS 2022 This preference form mu"
     }
    ]
   }
@@ -80074,7 +79577,7 @@
     "result": "text"
    },
    {
-    "title": "Boiler Maker_ Welding Advert.pdf",
+    "title": "Addendum.pdf",
     "pages": 1,
     "result": "scanned"
    }
@@ -80102,7 +79605,7 @@
     "source": "not found"
    }
   },
-  "extracted_at": "2026-12-21T11:13:09.064Z",
+  "extracted_at": "2026-12-22T10:48:04.974Z",
   "checklist": {
    "status": "found",
    "section": true,
@@ -80237,7 +79740,7 @@
     "source": "not found"
    }
   },
-  "extracted_at": "2026-12-21T11:13:09.549Z",
+  "extracted_at": "2026-12-22T10:48:05.801Z",
   "checklist": {
    "status": "found",
    "section": true,
@@ -80344,7 +79847,7 @@
     "result": "text"
    },
    {
-    "title": "Hydraulic Advert.pdf",
+    "title": "Addendum.pdf",
     "pages": 1,
     "result": "scanned"
    }
@@ -80372,7 +79875,7 @@
     "source": "not found"
    }
   },
-  "extracted_at": "2026-12-21T11:13:10.848Z",
+  "extracted_at": "2026-12-22T10:48:06.215Z",
   "checklist": {
    "status": "found",
    "section": true,
@@ -80569,11 +80072,11 @@
    "items": []
   }
  },
- "182932": {
+ "182935": {
   "status": "ok",
   "docs": [
    {
-    "title": "Tender Cancellation Letter -E3786GXMPDUV.pdf",
+    "title": "Publication of Names of Bidders iro advertised Competitive Bids - March 2023.pdf",
     "pages": 1,
     "result": "text"
    }
@@ -80600,11 +80103,207 @@
     "source": "not found"
    }
   },
-  "extracted_at": "2026-12-21T11:12:59.999Z",
+  "extracted_at": "2026-12-22T10:48:00.660Z",
   "checklist": {
    "status": "none-found",
    "section": false,
    "items": []
+  }
+ },
+ "182940": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Publication of Names of Bidders iro advertised Competitive Bids - March 2023.pdf",
+    "pages": 2,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-22T10:48:03.804Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "183000": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Regret Letter Template for Unsuccessful Suppliers - MPMAJ11056GX.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-22T10:48:04.257Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
+  }
+ },
+ "183011": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Detailed Specification.pdf",
+    "pages": 2,
+    "result": "text"
+   },
+   {
+    "title": "RFQ document.pdf",
+    "pages": 11,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "ial quotation • Duly completed and signed RFQ document • CSD • Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a written quotation to the Agricultural Research Council as per"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-22T10:48:00.627Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "• CSD • Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "• Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a written quotation t"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "• Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a wr"
+    }
+   ]
+  }
+ },
+ "183013": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Detailed Specification.pdf",
+    "pages": 2,
+    "result": "text"
+   },
+   {
+    "title": "RFQ document.pdf",
+    "pages": 11,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "ial quotation • Duly completed and signed RFQ document • CSD • Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a written quotation to the Agricultural Research Council as per"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-22T10:48:00.659Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "• CSD • Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "• Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a written quotation t"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "• Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a wr"
+    }
+   ]
   }
  }
 }

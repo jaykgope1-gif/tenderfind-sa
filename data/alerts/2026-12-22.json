@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T10:49:11.859Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 5,
+  "closing_soon": 3
+ },
+ "new": {
+  "Cleaning": {
+   "National": [
+    {
+     "id": "183011",
+     "title": "Pest Control Services",
+     "official_title": "Provision of Pest Control Services",
+     "nationwide": false,
+     "hq": "Gauteng",
+     "buyer": "Agricultural Research Council",
+     "province": "National",
+     "trade": "Cleaning",
+     "closing": "2027-01-11T11:00:00+02:00",
+     "closing_text": "Mon, 11 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/183011.html"
+    },
+    {
+     "id": "183013",
+     "title": "Pest Control Services",
+     "official_title": "Provision of Pest Control Services",
+     "nationwide": false,
+     "hq": "Gauteng",
+     "buyer": "Agricultural Research Council",
+     "province": "National",
+     "trade": "Cleaning",
+     "closing": "2027-01-11T11:00:00+02:00",
+     "closing_text": "Mon, 11 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/183013.html"
+    }
+   ]
+  },
+  "Security": {
+   "Mpumalanga": [
+    {
+     "id": "182935",
+     "title": "Security services (physical guarding, security technology and maintenance/support) at kendal… (60 months)",
+     "official_title": "PROVISION OF SECURITY SERVICES (PHYSICAL GUARDING, SECURITY TECHNOLOGY AND MAINTENANCE/SUPPORT) AT KENDAL POWER STATION (NKP AND NON-NKP…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "Mpumalanga",
+     "trade": "Security",
+     "closing": "2027-01-15T10:00:00+02:00",
+     "closing_text": "Fri, 15 Jan 2027, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182935.html"
+    },
+    {
+     "id": "182940",
+     "title": "Physical guarding services at National Key Points & Non –National Key Points at Kendal Power Station (1 year)",
+     "official_title": "Provision of physical guarding services for one year at National Key Points & Non –National Key Points at Kendal Power Station.",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "Mpumalanga",
+     "trade": "Security",
+     "closing": "2027-01-15T10:00:00+02:00",
+     "closing_text": "Fri, 15 Jan 2027, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182940.html"
+    }
+   ]
+  },
+  "Construction": {
+   "Mpumalanga": [
+    {
+     "id": "183000",
+     "title": "Regret letter for fischer valve refurbishment at majuba power station",
+     "official_title": "Regret letter for fischer valve refurbishment at majuba power station",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "Mpumalanga",
+     "trade": "Construction",
+     "closing": "2027-01-21T10:00:00+02:00",
+     "closing_text": "Thu, 21 Jan 2027, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/183000.html"
+    }
+   ]
+  }
+ },
+ "closing_soon": {
+  "Construction": {
+   "Mpumalanga": [
+    {
+     "id": "182730",
+     "title": "Regret letter for e2901dxmpour -to perform hot dip galvanizing of steel services for power plant… (5 years)",
+     "official_title": "Regret letter for e2901dxmpour -to perform hot dip galvanizing of steel services on as and when required basis for power plant maintenance…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "Mpumalanga",
+     "trade": "Construction",
+     "closing": "2026-12-25T10:00:00+02:00",
+     "closing_text": "Fri, 25 Dec 2026, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182730.html"
+    }
+   ],
+   "KwaZulu-Natal": [
+    {
+     "id": "178856",
+     "title": "Underberg himeville sewer upgrade: refurbishment (ward 3 & 2)",
+     "official_title": "Underberg himeville sewer upgrade: refurbishment (ward 3 & 2)",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Harry Gwala District Municipality",
+     "province": "KwaZulu-Natal",
+     "trade": "Construction",
+     "closing": "2026-12-25T12:00:00+02:00",
+     "closing_text": "Fri, 25 Dec 2026, 12:00",
+     "briefing": "Briefing · 09:00",
+     "compulsory_briefing": false,
+     "cidb": "7CE",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "MBD 1 form",
+       "MBD 4 form",
+       "MBD 5 form",
+       "MBD 6.1 form",
+       "MBD 8 form",
+       "MBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities",
+       "Joint venture agreement (if you bid as a joint venture)"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/178856.html"
+    }
+   ]
+  },
+  "Supplies": {
+   "National": [
+    {
+     "id": "178936",
+     "title": "Supply, Deliver, Install and Commission 53 Hybrid Lithium Battery Powered Inverters for the Wide Area…",
+     "official_title": "Appointment of a Service Provider to Supply, Deliver, Install and Commission 53 Hybrid Lithium Battery Powered Inverters for the Wide Area…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Air Traffic and Navigation Services Company Limited",
+     "province": "National",
+     "trade": "Supplies",
+     "closing": "2026-12-25T11:00:00+02:00",
+     "closing_text": "Fri, 25 Dec 2026, 11:00",
+     "briefing": "Compulsory briefing · Tue, 01 Dec · 12:00",
+     "compulsory_briefing": true,
+     "cidb": "4EB",
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 3.1 form",
+       "SBD 3.3 form",
+       "SBD 4 form",
+       "SBD 6.1 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "CIDB registration",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Briefing session attendance certificate",
+       "Pricing schedule or bill of quantities"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/178936.html"
+    }
+   ]
+  }
+ }
+}
