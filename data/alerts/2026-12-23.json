@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:56:21.913Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 2,
+  "closing_soon": 0
+ },
+ "new": {
+  "Professional services": {
+   "Limpopo": [
+    {
+     "id": "183030",
+     "title": "Maintenance at Limpopo Traffic Training College(Manenu)",
+     "official_title": "Maintenance at Limpopo Traffic Training College(Manenu)",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Limpopo - Department of Community Safety and Transport Management",
+     "province": "Limpopo",
+     "trade": "Professional services",
+     "closing": "2027-01-15T11:00:00+02:00",
+     "closing_text": "Fri, 15 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/183030.html"
+    }
+   ]
+  },
+  "Maintenance & repairs": {
+   "National": [
+    {
+     "id": "183031",
+     "title": "Publication of Bidders -Unit 3 Boiler Sheeting and Cladding Replacement",
+     "official_title": "Publication of Bidders -Unit 3 Boiler Sheeting and Cladding Replacement Tender Number E3717GXMPDUV",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "National",
+     "trade": "Maintenance & repairs",
+     "closing": "2027-01-29T10:00:00+02:00",
+     "closing_text": "Fri, 29 Jan 2027, 10:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/183031.html"
+    }
+   ]
+  }
+ },
+ "closing_soon": {}
+}

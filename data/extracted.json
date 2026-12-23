@@ -7650,44 +7650,6 @@
    ]
   }
  },
- "179030": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Publication of Names of Bidders iro advertised Competitive Bids - 07 May 2026.pdf",
-    "pages": 1,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-11-20T12:14:58.382Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
  "179045": {
   "status": "ok",
   "docs": [
@@ -34175,67 +34137,6 @@
    ]
   }
  },
- "180950": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFQ COLDROOMS.pdf",
-    "pages": 12,
-    "result": "text"
-   },
-   {
-    "title": "Rooi, Sosh, Tar Ran Wes Eik Agripark Annexure A.pdf",
-    "pages": 26,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "cidb_grade": {
-    "value": "2ME",
-    "source": "feed",
-    "snippet": "st and Eikenhof Agri-parks with CIDB Designation Grading of 2ME, EB or CE or Higher"
-   },
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": "2026-12-11",
-     "time": "11:00",
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "off and dated. (i) Compulsory site briefing attendance is required. (ii) 1 st Date: 11 December 2026 - Eikenhof at 11:00 (iii) 2 nd Date: 14 December 2026 – Start at Rand West at 11:00 and then Tarlton (iv) 3 rd Date: 15 December 2026 – Start at Soshanguve at 11:00 and then Rooiwal CONDITIONS OF THE RFQ"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-05T12:39:13.880Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "10. Completed SBD Forms i.e. SBD 4 and 6.1"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "SBD 6.1 PREFERENCE POINTS CLAIM FORM IN TERMS OF THE PREFERENTIAL PROCUREMENT REGULATIONS 2022 This preference form mus"
-    }
-   ]
-  }
- },
  "180951": {
   "status": "ok",
   "docs": [
@@ -44786,44 +44687,6 @@
    ]
   }
  },
- "181414": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "ADVERT - SCM 14-2027.pdf",
-    "pages": 1,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-07T14:14:30.610Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
  "181415": {
   "status": "ok",
   "docs": [
@@ -45543,44 +45406,6 @@
      "snippet": "(2) Tax Compliance Status PIN / Tax Clearance Certificate"
     }
    ]
-  }
- },
- "181427": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Regret Letter Template for Unsuccessful Suppliers - Boiler and Turbine Auxiliary Valves Refurbishment.pdf",
-    "pages": 1,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-07T14:14:31.348Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
   }
  },
  "181429": {
@@ -52455,57 +52280,6 @@
      "key": "sbd-6.1",
      "label": "SBD 6.1 form",
      "snippet": "Preference point claim form SBD 6.1"
-    }
-   ]
-  }
- },
- "181747": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "RFQ-KZN.M09DEC0146.pdf",
-    "pages": 9,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": {
-     "compulsory": true,
-     "date": null,
-     "time": null,
-     "venue": null
-    },
-    "source": "regex",
-    "snippet": "ature: Date: Compulsory Briefing/ Site Visit: Suppliers to provide the CSD Supplier Number (MAAA ----- ) and Tax Pin Certificate Quotations must be sent to scm@nmsa.org.za Enquiries regarding the advert to be directed to scm@nmsa.org.za  The RFQ creates no obligation whatsoever on the part of the Museum "
-   },
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "file outlining experience in lift maintenance. 2. Proof of CSD Registration 3. Compliant tax certificate 4. Evidence of relevant technical qualifications and industry registrations. 5. Details of the proposed maintenance team and technicians. 6. Proof of"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-09T17:24:18.085Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "SBD 4 DECLARATION OF INTEREST 1. Any legal person, including persons employed by the state¹, or persons having a kinship"
     }
    ]
   }
@@ -78422,61 +78196,6 @@
    "items": []
   }
  },
- "182722": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "ReadvertREQUEST FOR QUOTATION DOCUMENT - RFQ NO. 123-12-26-27 - BACKUP GENERATOR DIESEL REFILL.pdf",
-    "pages": 15,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "csd_required": {
-    "value": true,
-    "source": "regex",
-    "snippet": "CH PARTY MUST SUBMIT A SEPARATE TCS CERTIFICATE / PIN / CSD NUMBER. 2.6 WHERE NO TCS IS AVAILABLE BUT THE BIDDER IS REGISTERED ON THE CENTRAL SUPPLIER DATABASE (CSD), A CSD NUMBER MUST BE PROVIDED. 2.7 NO BIDS WILL BE CONSIDERED FROM"
-   },
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-18T10:03:40.957Z",
-  "checklist": {
-   "status": "found",
-   "section": false,
-   "items": [
-    {
-     "key": "sbd-1",
-     "label": "SBD 1 form",
-     "snippet": "INVITATION TO BID (SBD1) RFQ/P NUMBER: 123/12/26-27 CLOSING DATE: 23 DECEMBER 2026 CLOSING TIME: 11h00 DESCRIPTION OF GOODS/SERVICES Re-A"
-    },
-    {
-     "key": "sbd-4",
-     "label": "SBD 4 form",
-     "snippet": "(SBD FORMS - SBD4, SBD6.1 (where applicable), should be fully completed and signed by the supplier/service"
-    },
-    {
-     "key": "sbd-6.1",
-     "label": "SBD 6.1 form",
-     "snippet": "(SBD FORMS - SBD4, SBD6.1 (where applicable), should be fully completed and signed by the supplier/service"
-    }
-   ]
-  }
- },
  "182725": {
   "status": "ok",
   "docs": [
@@ -80304,6 +80023,87 @@
      "snippet": "• Valid BBBEE • Valid Tax pin • Mandatory documents as per the detailed specification 1. You are kindly requested to submit a wr"
     }
    ]
+  }
+ },
+ "183030": {
+  "status": "scanned",
+  "docs": [
+   {
+    "title": "SPECIFICATION TRAFFIC COLLEGE02652120261222154853.pdf",
+    "pages": 19,
+    "result": "scanned"
+   },
+   {
+    "title": "RFQ 012027.pdf",
+    "pages": 10,
+    "result": "scanned"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-23T10:55:13.245Z",
+  "checklist": {
+   "status": "unreadable",
+   "section": false,
+   "items": []
+  }
+ },
+ "183031": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Publication of Names of Bidders iro advertised Competitive Bids.pdf",
+    "pages": 1,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "csd_required": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2026-12-23T10:55:13.272Z",
+  "checklist": {
+   "status": "none-found",
+   "section": false,
+   "items": []
   }
  }
 }
