@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T10:37:35.638Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 0,
+  "closing_soon": 1
+ },
+ "new": {},
+ "closing_soon": {
+  "IT": {
+   "National": [
+    {
+     "id": "182520",
+     "title": "Specialist governance capacity to review, update, and develop ICT sops on demand (12 months)",
+     "official_title": "REQUEST FOR QUOTATION PROVISION OF SPECIALIST GOVERNANCE CAPACITY TO REVIEW, UPDATE, AND DEVELOP ICT SOPs ON DEMAND FOR A PERIOD OF 12…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Passenger Rail Agency of South Africa",
+     "province": "National",
+     "trade": "IT",
+     "closing": "2026-12-29T12:00:00+02:00",
+     "closing_text": "Tue, 29 Dec 2026, 12:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "none-found",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182520.html"
+    }
+   ]
+  }
+ }
+}
