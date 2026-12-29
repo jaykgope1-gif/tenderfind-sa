@@ -70282,44 +70282,6 @@
    ]
   }
  },
- "182520": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "SAP Ariba Sourcing User Guide - Supplier Responses E-Tender.pdf",
-    "pages": 30,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-15T23:50:50.916Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
  "182521": {
   "status": "ok",
   "docs": [
