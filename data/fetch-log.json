@@ -1,5 +1,29 @@
 [
  {
+  "at": "2026-12-30T11:16:10.803Z",
+  "ok": true,
+  "days": {
+   "2026-12-28": {
+    "releases": 0,
+    "badRecords": 0
+   },
+   "2026-12-29": {
+    "releases": 0,
+    "badRecords": 0
+   },
+   "2026-12-30": {
+    "releases": 0,
+    "badRecords": 0
+   }
+  },
+  "releases": 0,
+  "added": 0,
+  "updated": [],
+  "unchanged": 0,
+  "removed": 0,
+  "total": 1227
+ },
+ {
   "at": "2026-12-29T11:40:43.891Z",
   "ok": true,
   "days": {
@@ -2674,62 +2698,5 @@
   "unchanged": 230,
   "removed": 15,
   "total": 1356
- },
- {
-  "at": "2026-11-13T11:34:37.403Z",
-  "ok": true,
-  "days": {
-   "2026-11-11": {
-    "releases": 157,
-    "badRecords": 0
-   },
-   "2026-11-12": {
-    "releases": 150,
-    "badRecords": 0
-   },
-   "2026-11-13": {
-    "releases": 83,
-    "badRecords": 0
-   }
-  },
-  "releases": 390,
-  "added": 57,
-  "updated": [
-   {
-    "id": "177814",
-    "changes": [
-     "documents"
-    ],
-    "from": "2027-01-29T10:30:00+02:00",
-    "to": "2027-01-29T10:30:00+02:00"
-   },
-   {
-    "id": "177819",
-    "changes": [
-     "documents"
-    ],
-    "from": "2027-01-29T10:30:00+02:00",
-    "to": "2027-01-29T10:30:00+02:00"
-   },
-   {
-    "id": "178002",
-    "changes": [
-     "documents"
-    ],
-    "from": "2026-11-26T12:00:00+02:00",
-    "to": "2026-11-26T12:00:00+02:00"
-   },
-   {
-    "id": "178039",
-    "changes": [
-     "documents"
-    ],
-    "from": "2027-01-12T12:00:00+02:00",
-    "to": "2027-01-12T12:00:00+02:00"
-   }
-  ],
-  "unchanged": 329,
-  "removed": 92,
-  "total": 1302
  }
 ]
