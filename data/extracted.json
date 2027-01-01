@@ -49673,44 +49673,6 @@
    ]
   }
  },
- "181685": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Letter to Extend validity period of Tender E2451DXGOU.pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-08T14:56:26.301Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
  "181686": {
   "status": "no-pdf",
   "docs": [],
@@ -50150,82 +50112,6 @@
      "snippet": "ECSA Engineering Council of South Africa"
     }
    ]
-  }
- },
- "181694": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Letter to Extend validity period of Tender -E2349DXEAL.pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-08T14:56:27.461Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
-  }
- },
- "181697": {
-  "status": "ok",
-  "docs": [
-   {
-    "title": "Letter to Extend validity period of Tender E1599DXEALR.pdf",
-    "pages": 2,
-    "result": "text"
-   }
-  ],
-  "fields": {
-   "briefing": {
-    "value": null,
-    "source": "not found"
-   },
-   "cidb_grade": {
-    "value": null,
-    "source": "not found"
-   },
-   "bbbee_level": {
-    "value": null,
-    "source": "not found"
-   },
-   "csd_required": {
-    "value": null,
-    "source": "not found"
-   },
-   "location": {
-    "value": null,
-    "source": "not found"
-   }
-  },
-  "extracted_at": "2026-12-08T14:56:27.595Z",
-  "checklist": {
-   "status": "none-found",
-   "section": false,
-   "items": []
   }
  },
  "181701": {
@@ -79421,6 +79307,86 @@
    "status": "none-found",
    "section": false,
    "items": []
+  }
+ },
+ "183184": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "Request For Quotations ..pdf",
+    "pages": 4,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "ny registration form/corporate document (CIPCO) 2. Latest CSD Report 3. Fully completed SBD 4 4. Fully completed SBD 6.1 5. Fully completed SBD 6.2 6. Fully completed SBD 8 7. Fully completed SBD 9 8. Proof and/or undertaking by the prospective b"
+   },
+   "briefing": {
+    "value": null,
+    "source": "not found"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2027-01-01T11:51:37.793Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": "3. Fully completed SBD 4 4. Fully completed SBD 6.1 5. Fully completed SBD 6.2 6. Fully completed SBD 8 7. Fully completed SBD 9 8. Proo"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": "4. Fully completed SBD 6.1 5. Fully completed SBD 6.2 6. Fully completed SBD 8 7. Fully completed SBD 9 8. Proof and/or undertaking by the p"
+    },
+    {
+     "key": "sbd-6.2",
+     "label": "SBD 6.2 form",
+     "snippet": "5. Fully completed SBD 6.2 6. Fully completed SBD 8 7. Fully completed SBD 9 8. Proof and/or undertaking by the prospective bidder that reliab"
+    },
+    {
+     "key": "sbd-8",
+     "label": "SBD 8 form",
+     "snippet": "6. Fully completed SBD 8 7. Fully completed SBD 9 8. Proof and/or undertaking by the prospective bidder that reliable software will be used f"
+    },
+    {
+     "key": "sbd-9",
+     "label": "SBD 9 form",
+     "snippet": "7. Fully completed SBD 9 8. Proof and/or undertaking by the prospective bidder that reliable software will be used for this assignment. Non –"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "2. Latest CSD Report 3. Fully completed SBD 4 4. Fully completed SBD 6.1 5. Fully completed SBD 6.2 6. Fully completed SBD 8 7. Full"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "9. BBBEE Certification 10. Latest Municipal account/ rental invoice/ Lease agreement/ Proof of residence (to confirm address and existence of"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "10. Latest Municipal account/ rental invoice/ Lease agreement/ Proof of residence (to"
+    }
+   ]
   }
  }
 }

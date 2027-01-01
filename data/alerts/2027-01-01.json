@@ -1,0 +1,103 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T11:52:41.592Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 1,
+  "closing_soon": 2
+ },
+ "new": {
+  "Professional services": {
+   "Limpopo": [
+    {
+     "id": "183184",
+     "title": "Request for service provider for perfomamce of barcoding, verification, and compile grap compliant assets…",
+     "official_title": "Request for service provider for perfomamce of barcoding, verification, and compile grap compliant assets register",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "The Limpopo Community Education and Training College",
+     "province": "Limpopo",
+     "trade": "Professional services",
+     "closing": "2027-01-14T11:00:00+02:00",
+     "closing_text": "Thu, 14 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 4 form",
+       "SBD 6.1 form",
+       "SBD 6.2 form",
+       "SBD 8 form",
+       "SBD 9 form",
+       "CSD registration report (your MAAA supplier number)",
+       "B-BBEE certificate or sworn affidavit",
+       "Municipal rates account, not in arrears"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/183184.html"
+    }
+   ]
+  }
+ },
+ "closing_soon": {
+  "Security": {
+   "KwaZulu-Natal": [
+    {
+     "id": "182271",
+     "title": "Suitable and capable service providers are invited to bid for provision of security services… (36 months)",
+     "official_title": "Suitable and capable service providers are invited to bid for provision of security services for kwazulu-natal department of sport, arts…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Department of Sports, Arts & Culture",
+     "province": "KwaZulu-Natal",
+     "trade": "Security",
+     "closing": "2027-01-04T11:00:00+02:00",
+     "closing_text": "Mon, 04 Jan 2027, 11:00",
+     "briefing": "Compulsory briefing · 11:00 · Virtual (Microsoft Teams) https://teams.microsoft.com/meet/3870672783897831?p=qBbUPDq2OinlC5EAck",
+     "compulsory_briefing": true,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 3 form",
+       "SBD 4 form",
+       "CSD registration report (your MAAA supplier number)",
+       "COIDA letter of good standing",
+       "Pricing schedule or bill of quantities",
+       "PSIRA registration"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/182271.html"
+    }
+   ]
+  },
+  "Construction": {
+   "National": [
+    {
+     "id": "182606",
+     "title": "Koppies magistrate office: repair and renovation ( civil engineering services)",
+     "official_title": "Koppies magistrate office: repair and renovation ( civil engineering services).",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Public Works",
+     "province": "National",
+     "trade": "Construction",
+     "closing": "2027-01-04T11:00:00+02:00",
+     "closing_text": "Mon, 04 Jan 2027, 11:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/182606.html"
+    }
+   ]
+  }
+ }
+}
