@@ -79388,5 +79388,113 @@
     }
    ]
   }
+ },
+ "183185": {
+  "status": "ok",
+  "docs": [
+   {
+    "title": "WCCETC SCM 2026 04 Printers.pdf",
+    "pages": 37,
+    "result": "text"
+   }
+  ],
+  "fields": {
+   "briefing": {
+    "value": {
+     "held": false
+    },
+    "source": "regex",
+    "snippet": "n Bellville and the centres in Annexure C. Briefing session:No briefing session will be held. Bid validity:90 days from the closing date. Bid submission and enquiries Submission•Every bid must be submitted BOTH by email and as a hard copy. A bid received in o"
+   },
+   "csd_required": {
+    "value": true,
+    "source": "regex",
+    "snippet": "ax compliant, registered on the Central Supplier Database (CSD), authorised to supply and service the brand offered, and submits the documents listed below. Contract details Contract period:36 months from the date the College signs off installation. Operatin"
+   },
+   "cidb_grade": {
+    "value": null,
+    "source": "not found"
+   },
+   "bbbee_level": {
+    "value": null,
+    "source": "not found"
+   },
+   "location": {
+    "value": null,
+    "source": "not found"
+   }
+  },
+  "extracted_at": "2027-01-02T10:50:39.698Z",
+  "checklist": {
+   "status": "found",
+   "section": true,
+   "items": [
+    {
+     "key": "sbd-1",
+     "label": "SBD 1 form",
+     "snippet": "Mandatory documents•SBD 1 (Invitation to Bid) and SBD 4 (Bidder's Disclosure), completed and"
+    },
+    {
+     "key": "sbd-3.1",
+     "label": "SBD 3.1 form",
+     "snippet": "•Annexure A (Pricing Schedule, SBD 3.1) completed for all lines, and"
+    },
+    {
+     "key": "sbd-4",
+     "label": "SBD 4 form",
+     "snippet": "Mandatory documents•SBD 1 (Invitation to Bid) and SBD 4 (Bidder's Disclosure), completed and"
+    },
+    {
+     "key": "sbd-6.1",
+     "label": "SBD 6.1 form",
+     "snippet": "•SBD 6.1 (Preference Points Claim Form)"
+    },
+    {
+     "key": "sbd-7.1",
+     "label": "SBD 7.1 form",
+     "snippet": "Forms attached•SBD 1, SBD 4, SBD 6.1 and SBD 7.1 follow the annexures. The"
+    },
+    {
+     "key": "csd",
+     "label": "CSD registration report (your MAAA supplier number)",
+     "snippet": "•Central Supplier Database (CSD) report"
+    },
+    {
+     "key": "tax",
+     "label": "Tax compliance status PIN from SARS (or tax clearance certificate)",
+     "snippet": "•Valid tax compliance status (PIN) and VAT registration certificate, if"
+    },
+    {
+     "key": "bbbee",
+     "label": "B-BBEE certificate or sworn affidavit",
+     "snippet": "•A valid B-BBEE certificate or sworn affidavit, and other proof for the"
+    },
+    {
+     "key": "company",
+     "label": "Company registration documents (CIPC)",
+     "snippet": "•Company registration documents"
+    },
+    {
+     "key": "id",
+     "label": "Certified ID copies (owners or directors)",
+     "snippet": "Women6CSD report and identity documents"
+    },
+    {
+     "key": "rates",
+     "label": "Municipal rates account, not in arrears",
+     "snippet": "•Proof of address or municipal account (not older than 3 months)"
+    },
+    {
+     "key": "bank",
+     "label": "Bank confirmation letter",
+     "snippet": "•Bank confirmation letter (not older than 3 months)"
+    },
+    {
+     "key": "pricing",
+     "label": "Pricing schedule or bill of quantities",
+     "snippet": "•Annexure A (Pricing Schedule, SBD 3.1) completed for all lines, and"
+    }
+   ]
+  }
  }
 }

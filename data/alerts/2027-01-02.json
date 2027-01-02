@@ -1,0 +1,76 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:51:45.921Z",
+ "site": "https://tenderfind.co.za",
+ "note": "National tenders go only to subscribers in their head-office province (hq) or, when nationwide is true, to everyone.",
+ "counts": {
+  "new": 1,
+  "closing_soon": 1
+ },
+ "new": {
+  "Maintenance & repairs": {
+   "Western Cape": [
+    {
+     "id": "183185",
+     "title": "Leased Printing Equipment: Multifunction Copier Rental, Maintenance and Consumable (36 months)",
+     "official_title": "Provision of Leased Printing Equipment: Multifunction Copier Rental, Maintenance and Consumable for a period of Thirty-Six (36) months.",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "Western Cape - Community Education and Training College",
+     "province": "Western Cape",
+     "trade": "Maintenance & repairs",
+     "closing": "2027-01-29T04:30:00+02:00",
+     "closing_text": "Fri, 29 Jan 2027, 04:30",
+     "briefing": "No briefing session",
+     "compulsory_briefing": false,
+     "cidb": null,
+     "checklist": {
+      "status": "found",
+      "items": [
+       "SBD 1 form",
+       "SBD 3.1 form",
+       "SBD 4 form",
+       "SBD 6.1 form",
+       "SBD 7.1 form",
+       "CSD registration report (your MAAA supplier number)",
+       "Tax compliance status PIN from SARS (or tax clearance certificate)",
+       "B-BBEE certificate or sworn affidavit",
+       "Company registration documents (CIPC)",
+       "Certified ID copies (owners or directors)",
+       "Municipal rates account, not in arrears",
+       "Bank confirmation letter",
+       "Pricing schedule or bill of quantities"
+      ]
+     },
+     "url": "https://tenderfind.co.za/tender/183185.html"
+    }
+   ]
+  }
+ },
+ "closing_soon": {
+  "Supplies": {
+   "National": [
+    {
+     "id": "181754",
+     "title": "Medicine, pharmaceutical consumables and oxygen supply and delivery contract on “an as when… (60 months)",
+     "official_title": "For the provision of medicine, pharmaceutical consumables and oxygen supply and delivery contract for a period of 60 months on “an as when…",
+     "nationwide": false,
+     "hq": null,
+     "buyer": "ESKOM",
+     "province": "National",
+     "trade": "Supplies",
+     "closing": "2027-01-05T16:00:00+02:00",
+     "closing_text": "Tue, 05 Jan 2027, 16:00",
+     "briefing": null,
+     "compulsory_briefing": null,
+     "cidb": null,
+     "checklist": {
+      "status": "unreadable",
+      "items": []
+     },
+     "url": "https://tenderfind.co.za/tender/181754.html"
+    }
+   ]
+  }
+ }
+}
